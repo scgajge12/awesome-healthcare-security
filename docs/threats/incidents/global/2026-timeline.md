@@ -9,12 +9,12 @@
 
 | 区分 | サイバー攻撃 | その他の事案 |
 |---|---|---|
-| 病院系 | 110 | 5 |
+| 病院系 | 132 | 6 |
 | 製薬企業系 | 9 | 0 |
 | 医療関連事業者 | 57 | 5 |
 
 進行中の年である。
-本ページの収録は 2026 年 10 月 24 日時点で一次情報を確認できた事案に限り、海外で公表された医療関連の事案がこれで尽きることを示すものではない。
+本ページの収録は 2026 年 11 月 1 日時点で一次情報を確認できた事案に限り、海外で公表された医療関連の事案がこれで尽きることを示すものではない。
 米国の件数は、保健福祉省公民権局（HHS OCR）の侵害報告ポータルへ届け出られた影響人数を典拠とする。
 速報は [月報](../../../../monthly-reports/) に記録する。
 一次情報の強度が「報道のみ」の事案は、一覧表の行にとどめる。
@@ -33,6 +33,8 @@
 **分析**：10 月中旬から下旬に、米国中西部の病院と医療システムが、攻撃や不審な活動を受けてネットワークを自ら止める例が続いた。[Community Medical Center](#GL-2026-166) は重症の救急搬送を他院へ回し、[University Hospitals](#GL-2026-167) は待機的手技の日程を変え、Parkview Health（GL-2026-168）は患者ポータルと請求を止めた。University Hospitals と Parkview Health は公表の時点で原因を明らかにしておらず、停止の判断が原因の確定より先に来ている。停止が長引くほど、外部と接続して動く業務から順に影響が広がる。
 
 **分析**：10 月上旬までに公表された事案では、診療に使うデータそのものが戻らない形が現れた。[Green Clinic](#GL-2026-136) は過去の診療記録と予約表を戻せないまま、新しい臨床システムで診療を広げようとしている。[INCAN](#GL-2026-138) は照射装置が感染していないにもかかわらず、治療計画と線量のデータが暗号化されたため放射線治療を止めた。装置や基盤が動くことと、診療に必要なデータを正しいと確かめて使えることは、別に数える必要がある。
+
+**分析**：10 月下旬には、停止を短く抑えた事例と、診療系の外側から情報が出た事例が並んだ。[University of New Mexico Health](#GL-2026-179) は救急車の受入れを約 2 時間止めたのち、影響が端末にとどまると評価して 2 日で臨床業務を戻した。[Charité](#GL-2026-195) はウェブサーバ、エストレマドゥーラ州の公的医療サービス（GL-2026-196）は患者向けアプリから情報が出ており、いずれも診療は止まっていない。電子カルテを守れていても、患者が医療機関とやり取りする入口に集まる情報は別に守る必要がある。
 
 ---
 
@@ -92,13 +94,13 @@
 | GL-2026-115 | 2026-01（2026-09 届出） | Modoc Medical Center（米、カリフォルニア州） | 不正アクセス（データ窃取） | 未公表 | 公表なし | 診療の停止は公表されていない | 当事者公表（カリフォルニア州司法長官への届出。通知本文は未確認。発生から届出まで約 8 か月） |
 | [GL-2026-118](#GL-2026-118) | 2026-04 | GO2 Health（豪、クイーンズランド州ブリスベン） | フィッシングによるメールボックスの不正アクセス | フィッシングメール | 公表なし | 診療の停止は公表されていない | 当事者公表（患者通知は報道経由） |
 | [GL-2026-105](#GL-2026-105) | 2026-05-26 覚知（報道は 07-10） | Health Service Executive（愛。国の公的医療サービス）。カード印刷の委託先が被害 | サプライチェーン侵害 | 外部のカード印刷事業者のシステムへの攻撃 | 診療の受け方は変わらない。カードの発行を停止し、書状と暫定証明書で代替 | カード発行の停止が 05-27 から。7 月時点で継続。再開時期は未公表 | 当事者公表（報道経由） |
-| [GL-2026-113](#GL-2026-113) | 2026-06 | Premier Medical Group of the Hudson Valley（米、ニューヨーク州。複数診療科の医療グループ） | 不正アクセス（データ窃取） | 未公表 | 一部の IT システムが中断（報道） | 中断の期間は未公表 | 当事者公表（人数は報道） |
+| [GL-2026-113](#GL-2026-113) | 2026-06 | Premier Medical Group of the Hudson Valley（米、ニューヨーク州。複数診療科の医療グループ） | 不正アクセス（データ窃取） | 未公表 | 一部の IT システムが中断（報道） | 中断の期間は未公表 | 当事者公表（HHS OCR 届出 28 万 2075 人） |
 | [GL-2026-112](#GL-2026-112) | 2026-06 〜 2026-07 | Eskenazi Health（米、インディアナ州。公立の医療システム） | データ侵害（フィッシング） | 偽のメールのリンクを職員が開き、クラウドの業務アカウントが乗っ取られた | 公表なし | 診療の停止は公表されていない | 当事者公表 |
 | [GL-2026-107](#GL-2026-107) | 2026-07 | Centre hospitalier de Chaumont（仏、オート＝マルヌ県） | サイバー攻撃（種別は未公表） | 未公表（国の監視体制が不審なファイルを検知） | 診療は継続。局所的な低速化のみ。電話は維持 | インターネットから切断。期間は未公表 | 当事者公表（報道経由） |
 | [GL-2026-108](#GL-2026-108) | 2026-07（通知は 07-21） | Centre hospitalier de Perpignan（仏。ワクチン接種センターの委託先基盤） | サプライチェーン侵害 | 外部の事業者が提供するワクチン管理の基盤への不正アクセス | 未公表 | 診療の停止は公表されていない | 当事者公表（報道経由） |
 | GL-2026-109 | 2026-07 | Primo Caredent Group（伊、ヴェネト。歯科診療グループ） | 恐喝を伴う攻撃（詳細は未公表） | 未公表 | 公表なし | 公表なし | 報道のみ（会社の患者への警告を報道が伝える） |
-| GL-2026-116 | 2026-07 | Park Place Behavioral Healthcare（米、フロリダ州オセオラ郡。行動医療） | 不正アクセス | 未公表 | 公表なし | 公表なし | 報道のみ |
-| GL-2026-114 | 2026-07 | Saber Healthcare Group（米、オハイオ州。熟練看護施設とシニア向けリハビリ） | 不正アクセス | 未公表 | 公表なし | 公表なし | 報道のみ |
+| GL-2026-116 | 2026-07 | Park Place Behavioral Healthcare（米、フロリダ州オセオラ郡。行動医療） | 不正アクセス | 未公表 | 公表なし | 公表なし | HHS OCR 届出 7 万 1702 人（当事者の通知は未確認） |
+| GL-2026-114 | 2026-07 | Saber Healthcare Group（米、オハイオ州。熟練看護施設とシニア向けリハビリ） | 不正アクセス | 未公表 | 公表なし | 公表なし | HHS OCR 届出 28 万 2727 人（区分は Business Associate。当事者の通知は未確認） |
 | [GL-2026-106](#GL-2026-106) | 2026-08-01 に遮断（通知は 08-18） | Hvidovre Hospital、Region Hovedstaden（丁、コペンハーゲン近郊） | データ侵害 | 未公表 | 患者の治療に影響なし | 診療の停止なし | 当事者公表（報道経由） |
 | [GL-2026-117](#GL-2026-117) | 2026-08 | SIA Medical Centre（豪、ビクトリア州エッセンドン） | 不正アクセス（データ窃取と恐喝） | 未公表 | 患者へのサービス提供に影響なしと当事者が説明 | 診療の停止なし | 当事者公表（声明は報道経由） |
 | [GL-2026-110](#GL-2026-110) | 2026-08 | Park Dental Partners（米、ミネソタ州。歯科診療の支援） | 不正アクセス | 未公表 | 事業運営の重大な中断なし（当事者） | 診療の停止なし（当事者の説明による） | 当事者公表（SEC 提出） |
@@ -117,8 +119,8 @@
 | GL-2026-143 | 2026-08 公表 | The Hospital for Sick Children（SickKids、加、トロント） | 不正アクセス（職員情報） | 他組織も使う外部ソフトウェアの脆弱性 | 臨床系と患者情報は対象外。採用サイトが一時停止 | **診療の停止なし** | 当事者公表 |
 | GL-2026-144 | 2026-09 | General Santos Doctors Hospital（比、ジェネラルサントス市） | データ侵害（Rhysida が犯行を主張） | 未公表 | 公表なし | 公表なし | 報道のみ |
 | GL-2026-145 | 2026-09 末（2026-10 公表） | Institut ophtalmologique Sourdille-Atlantique（仏、サン＝テルブラン。眼科） | サプライチェーン侵害 | 旧予約委託先 Alaxione の基盤 | 現行の院内システムは対象外 | 診療の停止なし | 当事者公表 |
-| GL-2026-146 | 2026-10 | Kreiskliniken Kassel（独、ヘッセン州。ホーフガイスマーとヴォルフハーゲンの 2 拠点） | 不正アクセス（手口は調査中） | 調査中 | 受入、治療、通常業務を継続。IT の緊急時計画を発動 | **診療の停止なし**（運営者の説明） | 報道のみ |
-| GL-2026-147 | 2026-09 | Hôpital Paris Saint-Joseph（仏、パリ 14 区） | サプライチェーン侵害（データ流出） | 委託先の侵害（事業者名は未公表） | 公表なし | 公表なし | 報道のみ |
+| GL-2026-146 | 2026-10 | Kreiskliniken Kassel（独、ヘッセン州。ホーフガイスマーとヴォルフハーゲンの 2 拠点） | 不正アクセス（手口は調査中） | 調査中 | 受入、治療、通常業務を継続。IT の緊急時計画を発動 | **診療の停止なし**（運営者の説明） | 当事者公表 |
+| GL-2026-147 | 2026-09 | Hôpital Paris Saint-Joseph（仏、パリ 14 区）、Hôpital Marie-Lannelongue | サプライチェーン侵害（データ流出） | 患者の事務手続きを担う委託先の侵害（事業者名は未公表） | 病院の情報システム上の医療記録の侵害は確認されていない（当事者） | 公表なし | 当事者公表 |
 | GL-2026-148 | 2026-08 | WindRose Health Network（米、インディアナ州。地域保健センター） | サプライチェーン侵害 | 委託先が保守に使うリモート管理ツールの未公表の脆弱性 | 電子カルテのシステムに影響なし（当事者） | 公表なし | 当事者公表（HHS OCR 届出 3 万 3158 人） |
 | GL-2026-149 | 2025-12（2026-07 届出） | Lifespan Physician Group of Massachusetts（Brown Health Medical Group-MA、米、マサチューセッツ州） | 不正アクセス | 未公表（古いファイルサーバ） | 電子カルテは対象外と説明（報道） | 公表なし | 当事者公表（HHS OCR 届出 31 万 1760 人） |
 | GL-2026-150 | 2025-11 覚知（2026-08 届出） | Boston Health Care for the Homeless Program（米、マサチューセッツ州。地域保健センター） | 不正アクセス | 未公表 | ネットワークの障害があったと説明。内容と期間は未公表 | 未公表 | 当事者公表（HHS OCR 届出 20 万 1260 人） |
@@ -136,11 +138,11 @@
 | GL-2026-162 | 2026（2026-07 届出） | Nephrology Associates（米、カンザス州。腎臓内科） | 不正アクセス | 未公表 | 公表なし | 公表なし | 当事者公表（HHS OCR 届出 2 万 4088 人） |
 | GL-2026-163 | 2026-02 覚知（2026-09 届出） | Comprehensive Orthopaedics & Musculoskeletal Care（米、コネチカット州） | 不正アクセス（Crypto24 が主張と報道） | 未公表 | 公表なし | 公表なし | 当事者公表（HHS OCR 届出 2 万 1897 人） |
 | GL-2026-164 | 2026-07 | Bacon County Health Services（米、ジョージア州アルマ） | 不正アクセス（データ窃取の可能性） | 未公表 | 診療が中断しないよう対処したと説明 | 公表なし | 当事者公表（HHS OCR 届出 501 人、暫定値） |
-| GL-2026-165 | 2026-03（2026-09 通知） | Atlantic Digestive Specialists（米、ニューハンプシャー州。消化器科） | 不正アクセス | 未公表 | 公表なし | 公表なし | 報道のみ |
+| GL-2026-165 | 2026-03（2026-09 通知） | Atlantic Digestive Specialists（米、ニューハンプシャー州。消化器科） | 不正アクセス | 未公表 | 公表なし | 公表なし | HHS OCR 届出 17 万 3853 人（当事者の通知は未確認） |
 | [GL-2026-166](#GL-2026-166) | 2026-10 | Community Medical Center（米、ネブラスカ州フォールズシティ。24 床の地域病院） | サイバー攻撃（Qilin と報道） | 未公表 | 重症の救急搬送を他院へ。一部の予約を取消または延期。紙運用。救急外来は継続 | 10-19 の報道の直前の週末に発生。ネットワークを新たに構築中 | 当事者公表（報道経由） |
 | [GL-2026-167](#GL-2026-167) | 2026-10 | University Hospitals（米、オハイオ州クリーブランド。医療システム） | 不明（当事者はサーバの不審な活動の検知のみ公表） | 未公表 | インターネットから切断。MyChart が停止し、公式サイトは限られたサービスのみ提供。一部の予約と待機的手技の日程を変更 | 10-22 から。翌週まで影響が続く見込み（当事者） | 当事者公表（報道経由） |
-| GL-2026-168 | 2026-10 | Parkview Health（米、インディアナ州フォートウェイン。医療システム） | 不明（当事者は不審な活動の検知のみ公表） | 未公表 | ネットワークを自ら停止。MyChart が止まり、請求とビデオ診療は停止が続く | MyChart は 10-19 の報道の翌日（火）に復旧。請求とビデオ診療は未復旧 | 当事者公表（報道経由） |
-| GL-2026-169 | 2026-08 覚知（2026-10 に人数を公表） | Central Ohio Primary Care Physicians（米、オハイオ州。一次医療の医師グループ） | 不正アクセス（データ窃取） | 金銭の支払いを引き出す目的のソーシャルエンジニアリング | MyChart（Epic）に影響なし | 公表なし | 当事者公表（報道経由。影響 約 140 万人） |
+| GL-2026-168 | 2026-10 | Parkview Health（米、インディアナ州フォートウェイン。医療システム） | 不明（当事者は不審な活動の検知のみ公表） | 未公表 | ネットワークを自ら停止。MyChart が止まり、請求とビデオ診療は停止が続く | MyChart は 10-19 の報道の翌日（火）に復旧。10-25 までに全サービスの復旧を告知（報道ベース） | 当事者公表（報道経由） |
+| GL-2026-169 | 2026-08 覚知（2026-10 に人数を公表） | Central Ohio Primary Care Physicians（米、オハイオ州。一次医療の医師グループ） | 不正アクセス（データ窃取） | 金銭の支払いを引き出す目的のソーシャルエンジニアリング | MyChart（Epic）に影響なし | 公表なし | 当事者公表（影響 約 140 万人。初期調査の値） |
 | GL-2026-170 | 2026-08（2026-09 に調査中と公表、2026-10 に通知） | Mankato Clinic（米、ミネソタ州マンケート） | 不正アクセス（データ窃取） | 未公表 | 診療とサービスに影響なし（当事者） | **診療の停止なし** | 当事者公表 |
 | GL-2026-171 | 2026-03（2026-09 通知） | Mid Florida Dermatology & Plastic Surgery（米、フロリダ州） | 不正アクセス | 未公表 | 公表なし | 公表なし | 報道のみ（HHS OCR 届出 8 万 5585 人と報道） |
 | GL-2026-172 | 2026-08 | Northern Counties Health Care（米、バーモント州。一次医療と歯科の診療所網） | 不明（技術環境の一部への影響） | 未公表 | 診療所は開いたまま。軽い遅延の可能性 | 公表なし | 当事者公表 |
@@ -150,6 +152,28 @@
 | GL-2026-176 | 2026-08 | SPZOZ Warszawa-Ursynów（波、ワルシャワ市ウルシヌフ区。公立の外来診療所網） | ランサムウェア | 未公表（メールサーバの防御が破られた） | 公表なし。報道は通常業務と受付は止まらなかったと伝える | 公表なし | 当事者公表 |
 | GL-2026-177 | 2026-08 〜 2026-09 | NZOZ Śródmieście（波、グディニャとレダの診療所網） | 不正アクセス（データ窃取） | 未公表 | 公表なし | 公表なし | 当事者公表 |
 | GL-2026-178 | 2026-10 | Cutlers Hill Surgery（英、サフォーク州ヘールズワース。調剤部門を持つ GP 診療所） | サイバーインシデント（詳細は未公表） | 未公表 | 調剤部門の医薬品の発注ができず、一部の薬の入手が遅れうる。代わりの卸を探している | 公表なし（継続中） | 当事者公表（報道経由） |
+| [GL-2026-179](#GL-2026-179) | 2026-10 | University of New Mexico Health（UNM Health、米、ニューメキシコ州アルバカーキ。大学の医療システム） | サイバー攻撃（当事者は種別を公表せず。BYOD が犯行を主張と報道） | 未公表 | 救急車を約 2 時間他院へ回し、外来と外来手術を当日中止 | 10-26 に停止、10-27 に外来再開、10-28 に臨床業務の完全な復旧を公表 | 当事者公表 |
+| GL-2026-180 | 2026-09 覚知（2026-10 通知） | BASS Medical Group（米、カリフォルニア州ウォルナットクリーク。複数診療科の医師グループ） | 不正アクセス（データの閲覧または取得の可能性） | 未公表 | 公表なし | 公表なし | 当事者公表（州司法長官への届出。人数は未公表） |
+| GL-2026-181 | 2026-08（2026-10 告知） | NorthShore Health Centers（米、インディアナ州ポーテージ。地域保健センター） | 不正アクセス（Insomnia がデータを公開したと報道） | 未公表 | 公表なし | 公表なし | 当事者公表（人数は審査中） |
+| GL-2026-182 | 2026（2026-09 届出） | Vernon & Waldrep OB-Gyn Associates（米、テキサス州。産婦人科） | 不正アクセス | 未公表 | 公表なし | 公表なし | HHS OCR 届出 1 万 7435 人（当事者の通知は未確認） |
+| GL-2026-183 | 2026-08 覚知（2026-10 通知） | Desert Orthopaedic Center（米、ネバダ州ラスベガス、ヘンダーソン。整形外科） | 不正アクセス（情報の閲覧または複製の可能性） | 未公表 | 公表なし | 公表なし | 当事者公表（通知の写し。人数は審査中） |
+| GL-2026-184 | 2026-01 覚知（2026-09 通知） | Telecare Corporation（米、カリフォルニア州アラメダ。行動医療の提供者） | 不正アクセス（Qilin が犯行を主張） | 未公表 | 公表なし | 公表なし | 当事者公表（通知の写し。人数は未公表） |
+| GL-2026-185 | 2026（2026-09 届出） | Young C. Park DDS（Park Dental、米、バージニア州。歯科） | データ侵害（詳細は未確認） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 1 万 2400 人 |
+| GL-2026-186 | 2026-07（2026-09 届出） | The Kenaitze Indian Tribe（米、アラスカ州。部族の保健医療） | データ侵害（詳細は未確認） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 9319 人 |
+| GL-2026-187 | 2026-08（2026-10 届出） | Bright Smile Dental Care（米、インディアナ州。歯科） | ランサムウェア（報道ベース） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 7601 人 |
+| GL-2026-188 | 2026（2026-10 届出） | Hattiesburg Eye Clinic（米、ミシシッピ州。眼科） | データ侵害（詳細は未確認） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 6137 人 |
+| GL-2026-189 | 2026（2026-08 届出） | Psychiatry of Texas（米、テキサス州。行動医療） | データ侵害（詳細は未確認） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 5902 人 |
+| GL-2026-190 | 2026（2026-10 届出） | Bay Area Psychological Consultants（米、フロリダ州。行動医療） | データ侵害（詳細は未確認） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 5679 人 |
+| GL-2026-191 | 2026（2026-09 届出） | Cameron Regional Medical Center（米、ミズーリ州。病院） | データ侵害（詳細は未確認） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 5468 人 |
+| GL-2026-192 | 2026-07（2026-09 届出） | Center for Bone and Joint Surgery of the Palm Beaches（米、フロリダ州。整形外科） | ウェブサイトのフォームが侵害された可能性（報道ベース） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 5461 人 |
+| GL-2026-193 | 2026（2026-08 届出） | Mountain Rheumatology（米、コロラド州。リウマチ科） | データ侵害（詳細は未確認） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 5378 人 |
+| GL-2026-194 | 2026-10 | Kamalnayan Bajaj Hospital（印、マハーラーシュトラ州チャトラパティ・サンバージーナガル。民間の総合病院） | ランサムウェア（要求文は Crypto24 を名乗ると報道） | 未公表 | 病院情報システムとサーバ 9 台が停止。請求、保険請求、公的医療保障の給付処理を手作業に切り替え（報道） | 未公表 | 報道のみ |
+| [GL-2026-195](#GL-2026-195) | 2026-10 | Charité – Universitätsmedizin Berlin（独、ベルリン。大学病院） | 不正アクセス（ウェブサーバからの連絡先の窃取） | 未公表（当事者は PHP の脆弱性とは無関係と説明） | **診療への影響なし**（当事者） | ウェブサーバを隔離して停止 | 当事者公表（人数は報道経由の広報の回答） |
+| GL-2026-196 | 2026-10 覚知（2026-10-29 公表） | Servicio Extremeño de Salud（西、エストレマドゥーラ州の公的医療サービス）。患者向けアプリ CSOnline | 不正アクセス（臨床情報の窃取） | 未公表（捜査で特定したとする） | 診療系システムの停止なし（当事者） | **診療の停止なし** | 当事者公表（州政府。対象 1 万 8416 人） |
+| GL-2026-197 | 2026-09 | Huisartsencentrum Klein Iterson（蘭、ハウダ。2 拠点の GP 診療所） | 不正アクセス（データ窃取。LockBit 5.0 が犯行を主張と報道） | 未公表 | システムを停止（報道） | 未公表 | 当事者公表 |
+| GL-2026-198 | 2026-10 | DNC Sağlık Hizmetleri（土、アンカラ県チャンカヤ区。民間の保健医療機関、病院か診療所かは未特定） | ランサムウェア | 未公表 | 公表なし | 未公表 | 公的機関の公表（個人データ保護庁 KVKK） |
+| GL-2026-199 | 2026-07（2026-08 公表） | Kolmostien Terveys（芬、ピルカンマー県。委託を受けて保健医療と社会福祉を担う事業者） | データ侵害（ファイルへの不正アクセス） | 未公表 | 患者記録には到達していないと説明 | 公表なし | 当事者公表（個人データの管理者である福祉サービス県） |
+| GL-2026-200 | 2026-09 | ヤロスラヴリ州立臨床病院（露、ヤロスラヴリ） | ランサムウェア | 未公表 | 公表なし。データを復元したと報道（方法は未確認） | 未公表 | 報道のみ |
 
 <a id="GL-2026-01"></a>
 
@@ -739,7 +763,7 @@ flowchart TD
 
 **報道ベース**
 
-- SecurityWeek は、HHS への届出として **28 万 2075 人**が対象と伝える。HHS OCR のポータルは本調査で参照できていない。
+- HHS OCR のポータルには、2026 年 8 月 21 日の届出として **28 万 2075 人**が掲載されている（2026 年 11 月 1 日取得）。SecurityWeek の報道の人数と一致する。
 - SecurityWeek は、6 月に一部の IT システムが中断したと伝える。中断の期間は確認できていない。
 - 犯行声明は確認されていない。
 
@@ -1060,6 +1084,7 @@ flowchart TD
 
 - 電子新聞は 2026 年 9 月 30 日に、約 20 の中小病院が同時にランサムウェアに感染したと報じた。複数の病院で同一の種類が確認され、電子カルテ（EMR）と PACS が対象になった。被害病院は関連法に基づき、韓国インターネット振興院（KISA）と韓国社会保障情報院へそれぞれ申告した。複数の病院が同じ医療ソフトウェアを使っていたことから、専門家は医療ソフトウェアの供給網経由の可能性を指摘している。侵入経路は調査中で、推測の段階である。
 - 2026 年 10 月 19 日の国政監査で、国会議員が韓国社会保障情報院の資料を公開した。2026 年 1 月から 9 月に民間の医療機関で申告された侵害事故は 28 件で、2025 年通年の 11 件の 2.5 倍を超える。28 件のうち 26 件がランサムウェアだった。遠隔保守のために開けたままのポートと、遠隔操作ソフトウェアの脆弱性が主な経路に挙げられている。24 時間の医療セキュリティ監視サービスへの加入は、病院と医院 7 万 5560 か所のうち 5 か所にとどまる（2026 年 9 月 30 日時点）。病院名は公表されていない
+- 同じ 10 月には、国会議員が保健福祉部の提出資料として、別の集計も公表した。一つは 2020 年 2 月から 2026 年 5 月の医療機関の侵害事故 114 件で、うちランサムウェアが 102 件、施設の内訳は医院 49、病院 43、総合病院 17、上級総合病院 5 である。もう一つは 2021 年から 2026 年 8 月の 109 件で、うちランサムウェアが 98 件、2026 年は 8 か月で 16 件と 2025 年通年の 11 件を超えた（[매일신문](https://www.imaeil.com/page/view/2026101107205270852)、2026 年 10 月 11 日、[천지일보](https://www.newscj.com/news/articleView.html?idxno=3437923)、2026 年 10 月 5 日）。社会保障情報院の 28 件とは集計の範囲と期間が異なる。約 20 の病院の名称、経路、データ流出の有無は、11 月 1 日時点でも公表されていない
 
 **分析**
 
@@ -1181,12 +1206,12 @@ flowchart TD
 - 発生時期：週末に攻撃を受けたと、2026 年 10 月 19 日（月）の報道が CEO の説明として伝えている。日付は特定されていない。
 - 対象組織：ネブラスカ州フォールズシティの Community Medical Center。当事者のサイトは、24 床の地域病院と説明している。
 - 攻撃種別：コンピュータネットワークの一部への侵入。被害の全体はまだ分からないとしている。
-- 攻撃グループ：報道は、Qilin が侵入したと伝えている。当事者の文書による公表と、公的機関の発表は確認できていない。
+- 攻撃グループ：報道は、Qilin が侵入したと伝えている。当事者の文書による公表と、公的機関の発表は確認できていない。リークサイトを集計するサイトは、10 月 31 日に Qilin が同院を掲載したと記録している（犯行の主張のみ）。
 - 初期侵入経路：未公表。
 - 診療への影響：一部の予約を取り消し、ほかを延期した。救急車は重症の患者を他院へ運んでいる。職員はコンピュータではなく紙で記録している。救急外来は開いている。
 - 業務停止期間：コンピュータシステムを遮断した。交換用の端末を取り寄せ、リンカーンの Bryan Health が端末を提供した。ネットワークを丸ごと新しく構築している。終了時期は公表されていない。
 - 情報流出：患者の情報は侵害されていないとしている。外部の専門家が検証し、ほかの問題が見つかれば通知するとしている。
-- 当事者のウェブサイト上の告知は、10 月 24 日時点で確認できない。
+- 当事者のウェブサイト上の告知は、11 月 1 日時点でも確認できない。
 
 **分析**
 
@@ -1215,7 +1240,7 @@ flowchart TD
 - 初期侵入経路：未公表。
 - 侵害範囲：未公表。予防のためシステムをインターネットから切り離した。これにより、患者ポータル（MyChart）を含む一部のサービスとプログラムが一時的に使えなくなった。公式サイトは、障害が起きて限られたサービスのみ提供していると告知し、結果や予約の問い合わせは担当の診療所へ直接連絡するよう案内している。
 - 診療への影響：当初、広報担当は患者の診療への影響は今のところないと説明した。10 月 23 日の声明で、一部の予約と待機的手技（日程を選べる手術や処置）の日程変更を始めたとした。
-- 業務停止期間：10 月 22 日から。影響の一部は翌週まで続く見込みと説明している。
+- 業務停止期間：10 月 22 日から。影響の一部は翌週まで続く見込みと説明している。当事者の告知ページは、サーバとネットワークをインターネットから切り離したため、多くのアプリケーションは院内では動くが外部とデータを送受信できないと説明している。MyChart は停止中で、検査結果は臨床側では参照できるが MyChart では見られない。窓口では支払いを受け付けず、電子処方が使えないときは印刷、FAX、電話で処方する。報道は、10 月 29 日時点でも大半のウェブサイトと MyChart が止まり、一部の拠点で UH のネットワークへの接続と保険の事前承認に支障があると伝える。同じ報道は、大半の予約と手技は通常どおりと伝える。データの閲覧や流出の有無は公表されていない。
 - 情報流出：公表されていない。
 
 **分析**
@@ -1227,8 +1252,79 @@ flowchart TD
 **一次情報**
 
 - [University Hospitals experiencing 'digital service disruptions'](https://www.cleveland19.com/2026/10/23/university-hospitals-experiencing-digital-service-disruptions/)（Cleveland19 による当事者声明の報道、2026 年 10 月 23 日）
-- [University Hospitals](https://www.uhhospitals.org/)（当事者。サイトの障害と MyChart の不具合の告知。不審な活動への言及はない）
+- [Cybersecurity Incident](https://www.uhhospitals.org/cybersecurity-incident)（University Hospitals。日付の記載はない）
+- [Most University Hospitals websites still down a week after cybersecurity incident](https://www.ideastream.org/health/2026-10-29/most-university-hospitals-websites-still-down-a-week-after-cybersecurity-incident)（Ideastream、2026 年 10 月 29 日）
 - [Hoodline の報道](https://hoodline.com/2026/10/university-hospitals-takes-systems-offline-after-unusual-server-activity-mychart-still-down/)（2026 年 10 月。本文は未確認）
+
+---
+
+<a id="GL-2026-179"></a>
+
+### GL-2026-179 University of New Mexico Health（2026 年 10 月、米）
+
+**事実**
+
+- 発生時期：2026 年 10 月 26 日（月）。当事者は、午前 11 時ごろに IT セキュリティの担当が封じ込めを始めたとしている。同日 14 時 30 分に第 1 報を出し、10 月 28 日 12 時 39 分まで更新した。
+- 対象組織：ニューメキシコ州アルバカーキの University of New Mexico Health Sciences Center と、その医療システム UNM Health（UNM Hospital、Sandoval Regional Medical Center ほか）。
+- 攻撃種別：当事者は「サイバーセキュリティの事象」とのみ呼び、ランサムウェアとは述べていない。
+- 攻撃グループ：当事者は公表していない。報道は、恐喝グループ BYOD がリークサイトに掲載し、病院向けの復号鍵を無償で渡すと書いたと伝える（BYOD が主張と報道）。当事者は、犯行を名乗る者に応じたり接触したりしないよう、患者、学生、職員、地域に呼びかけ、犯行グループに何ら譲歩していないと述べている。
+- 初期侵入経路：未公表。
+- 侵害範囲：10 月 27 日の評価で、影響は一部の利用者の端末にとどまり、基幹システムとサーバへは及んでいないと説明した。
+- 診療への影響：10 月 26 日 12 時 30 分から 14 時 30 分まで、救急車をすべて他院へ回し、新規の患者の受入れを制限した。外来手術と外来の予約は当日の残りを中止し、患者には救急は 911 へと案内した。14 時 30 分から段階的に戻した。医療系の学部の授業を 10 月 27 日に休講とし、不要不急の職員を自宅待機とした。
+- 業務停止期間：10 月 27 日に外来を再開し、同日 14 時 2 分の更新で、重要な電子システムが戻り、全病院が通常運用で救急搬送も通常に戻ったとした。10 月 28 日に授業と研究を再開し、臨床業務は完全に機能していると公表した。
+- 初動対応：緊急対策本部を立ち上げ、州と連邦の法執行機関へ通報した。刑事事件として捜査中である。
+- 情報流出：当事者は公表していない。報道は、職員の端末で合成音声のメッセージが流れ、学生と職員の個人情報を盗んだと主張したと伝え、BYOD は電子カルテの名簿などを盗んだと主張している（報道ベース）。いずれも当事者は認めていない。
+- 二次被害への注意：犯行を名乗る者からの連絡は保存し、FBI のインターネット犯罪苦情センター（IC3）へ通報するよう案内した。補償を持ちかける詐欺にも注意を促している。
+
+**分析**
+
+- 封じ込めの開始から救急車の受入れ停止まで約 1 時間半、受入れの停止から再開まで 2 時間である。州の大学医療システムが救急を止めた時間は、本年の [Community Medical Center](#GL-2026-166) や [AnMed](#GL-2026-26) と比べて短い。影響が端末にとどまり、基幹システムに及んでいないと早く判断できたことが、停止を短くした。端末と基幹系を分けて評価できる構成と記録があるかが、停止の長さを決める（[ネットワークの分離](../../../technology/segmentation.md)、[サイバー BCP](../../../response/bcp-cyber.md)）。
+- 攻撃者が病院向けの復号鍵を無償で渡すと書いた一方で、データを保持し続けると述べたと報じられている。暗号化の解除と窃取したデータによる恐喝を切り分け、病院の停止による非難を避けつつ恐喝を続ける形である。当事者が犯行を名乗る者に応じないよう地域へ呼びかけたのは、患者や職員に直接連絡が届くことを見越した対応といえる。
+- 患者のデータが盗まれたかは公表されていない。端末のみの影響との評価は、暗号化の範囲の評価であり、窃取の範囲の確定は今後の調査による。
+
+```mermaid
+flowchart LR
+    A["2026-10-26<br>11:00 ごろ封じ込め開始"] --> B["12:30 〜 14:30<br>救急車を他院へ<br>新規受入れを制限"]
+    B --> C["外来と外来手術<br>当日を中止"]
+    C --> D["10-27<br>外来再開、救急搬送が通常に"]
+    D --> E["10-28<br>臨床業務が完全に機能"]
+    F["BYOD がリークサイトに掲載<br>（報道）"] -.-> G["当事者は接触しないよう<br>地域へ呼びかけ"]
+```
+
+**一次情報**
+
+- [UNM Warns Public Not to Engage with Any Groups Claiming Responsibility for Cybersecurity Threat](https://hscnews.unm.edu/news/ambulance-traffic-diverted-clinical-appointments-cancelled-and-classes-cancelled-due-to-cybersecurity-issue-at-unm-hsc)（UNM Health Sciences、2026 年 10 月 26 日初出、10 月 28 日 12 時 39 分更新）
+- [UNM Health ransomware attack disrupts patient care, surgeries](https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/)（BleepingComputer、2026 年 10 月 27 日。BYOD の主張は報道による）
+- [University of New Mexico Health System Diverts Ambulances Due to Ransomware Attack](https://www.hipaajournal.com/university-new-mexico-health-system-cyberattack/)（HIPAA Journal、2026 年 10 月 28 日）
+- [Cyberattack disrupts University of New Mexico hospitals, extortion group claims attack](https://www.helpnetsecurity.com/2026/10/27/university-of-new-mexico-hospitals-cyberattack/)（Help Net Security、2026 年 10 月 27 日。合成音声のメッセージの記述は報道による）
+
+---
+
+<a id="GL-2026-195"></a>
+
+### GL-2026-195 Charité – Universitätsmedizin Berlin（2026 年 10 月、独）
+
+**事実**
+
+- 発生時期：攻撃の日付は公表されていない。報道は、ウェブサイトが 10 月 27 日に一時到達できなくなり、攻撃を知った時点で該当のサーバを隔離して停止したと伝える（報道ベース）。当事者は 10 月 30 日に公表した。
+- 対象組織：ベルリンの大学病院 Charité – Universitätsmedizin Berlin。
+- 攻撃種別：不正アクセス。ウェブサイトも置いているウェブサーバが攻撃され、個人の連絡先のデータが持ち出された。
+- 攻撃グループ：公表されていない。
+- 初期侵入経路：公表されていない。前の週にウェブサイトを予防のため一時停止した原因の PHP の脆弱性とは、関係がないと明言している。
+- 情報流出：職員と学生の連絡先と、ウェブの問い合わせフォームで連絡した外部の人（予約の依頼を含む）の連絡先。報道は、広報の回答として、職員と学生が約 4 万 6000 人、プレスとニュースレターの配信先が約 1500 件、問い合わせフォームの利用者が約 9 万人で、計約 14 万件と伝える（報道ベース。推計値）。項目は氏名、メールアドレス、場合により所属で、予約の依頼の自由記述に受診の理由や病歴が書かれている可能性がある利用者には個別に知らせるとされる。同じ報道は、Charité が GDPR 第 9 条の健康データは対象外と説明し、刑事告訴したと伝える（報道ベース）。
+- 診療への影響：診療は影響を受けておらず、今も受けていないとしている。
+- 初動対応：監督機関と捜査機関に連絡している。対象者へ個別に知らせるとしている。
+
+**分析**
+
+- 侵害されたのは電子カルテではなく、広報と問い合わせのためのウェブサーバである。それでも、予約の依頼のフォームに患者が自由に書いた受診の理由が残っていれば、診療情報に近い情報が出る。問い合わせフォームの送信内容をウェブサーバに貯めず、受け取ったら院内の管理された場所へ移して消す運用にすると、ウェブサーバの侵害で出る範囲が狭まる。国内の Studio の侵害（[JP-2026-22](../japan/2026-timeline.md#JP-2026-21-sources)）も、問い合わせフォームの内容が対象だった。
+- 前の週に、PHP の脆弱性の公表を受けて独語圏とベルギーの多くの病院がウェブサイトを予防のため止めている。Charité は本件をその脆弱性と無関係と明言した。原因が同じ時期の既知の脆弱性かどうかを明示すると、ほかの医療機関が自組織の点検の要否を判断しやすくなる。ただし、実際の侵入経路は公表されていない。
+- 人数は広報の回答の積み上げで、公式の合計値ではない。
+
+**一次情報**
+
+- [Cyberangriff auf Charité-Webserver](https://www.charite.de/die_charite/themen/cyberangriff_auf_charite_webserver/)（Charité、2026 年 10 月 30 日）
+- [Charité: Knapp 140.000 Kontaktdaten bei Cyberangriff abgeflossen](https://www.aerzteblatt.de/news/charite-knapp-140000-kontaktdaten-bei-cyberangriff-abgeflossen-2c5a0f50-38aa-43f2-8fd9-1163f6deef74)（Deutsches Ärzteblatt、2026 年 10 月 30 日。人数と項目、サーバの停止の時期は報道による）
 
 ---
 
@@ -1241,8 +1337,8 @@ flowchart TD
 - **Next Level Medical（GL-2026-93）**：2026 年 7 月 11 日に不審な活動を検知し、7 月 29 日にも同様の活動を検知した。調査により、第三者がネットワーク上のファイルを複製していたことが確認された。氏名、生年月日、社会保障番号、診療情報、保険情報が対象である。PEAR を名乗るグループがリークサイトへ掲載して犯行を主張した（掲載は後に削除された）。[HIPAA Journal](https://www.hipaajournal.com/cyberattack-cedar-county-memorial-hospital/) による当事者公表の整理
 - **犯行声明のみが根拠の事例**（Unimed Anápolis、Rajagiri Hospital、IntraCare、Misericórdia de Santo Tirso、Wielkopolskie Centrum Medyczne REMEDIUM、Aroostook Mental Health Services、FMRS Health Systems、Rocky Mountain Care、Cooperativa de Hospitales de Antioquia、RENAFAN、Suchthilfe direkt Essen、Leinerstift）：[Comparitech Healthcare Ransomware Roundup H1 2026](https://www.comparitech.com/news/healthcare-ransomware-roundup-h1-2026-stats-on-attacks-ransoms-and-data-breaches/) および [同 Q1 2026](https://www.comparitech.com/news/healthcare-ransomware-roundup-q1-2026-stats-on-attacks-ransoms-and-data-breaches/)。当事者の公表資料では裏付けが取れていないため、一覧の強度欄を「報道のみ」としている
 - **Modoc Medical Center（GL-2026-115）**：カリフォルニア州司法長官のデータ侵害の届出一覧に、違反日 2026 年 1 月 19 日と 27 日、届出日 2026 年 9 月 22 日として掲載されている（[Modoc Medical Center](https://oag.ca.gov/ecrime/databreach/reports/sb24-630126)）。通知の本文は未確認で、情報の種別は [HIPAA Journal](https://www.hipaajournal.com/california-critical-access-hospital-cybersecurity-incident/) の整理による
-- **Park Place Behavioral Healthcare（GL-2026-116）**：[HIPAA Journal](https://www.hipaajournal.com/california-critical-access-hospital-cybersecurity-incident/) による整理（報道ベース）。2026 年 7 月 23 日に不審な活動を特定し、9 月 17 日に通知を始めたと伝える。当事者の通知は確認できていない
-- **Saber Healthcare Group（GL-2026-114）**：[HIPAA Journal](https://www.hipaajournal.com/data-breaches-saber-healthcare-buchalter/) による州司法長官への届出の整理（報道ベース）。2026 年 7 月 27 日に事案を特定し、8 月 19 日にサーバの審査を終え、3000 人超が対象と伝える。当事者の通知は確認できていない
+- **Park Place Behavioral Healthcare（GL-2026-116）**：[HIPAA Journal](https://www.hipaajournal.com/california-critical-access-hospital-cybersecurity-incident/) による整理（報道ベース）。2026 年 7 月 23 日に不審な活動を特定し、9 月 17 日に通知の対象者を確定したと伝える。当事者の通知は確認できていない。HHS OCR には 2026 年 8 月 26 日に Osceola Mental Health の名で 7 万 1702 人と届け出られている
+- **Saber Healthcare Group（GL-2026-114）**：[当事者の告知の写し（PDF）](https://www.classaction.org/media/saber-healthcare-group-data-breach-web-notice-2026.pdf)（2026 年 9 月 25 日付。classaction.org の転載で、当事者のサイト上の原本は未確認）。2026 年 7 月 27 日に事案を特定し、8 月 19 日にサーバの審査を終えた。HHS OCR には 2026 年 9 月 25 日に、区分を Business Associate として 28 万 2727 人と届け出られている
 - **Primo Caredent Group（GL-2026-109）**：Il Mattino di Padova（2026 年 7 月 25 日。URL は未取得）が、会社が患者へ「支払わず、不審なメッセージに返信しない」よう警告したと報じ、LeMagIT の [Cyberhebdo（2026 年 7 月 31 日）](https://www.lemagit.fr/actualites/366646853/Cyberhebdo-du-31-juillet-2026-une-partie-de-lAngola-passe-sur-repondeur)が恐喝型の攻撃と記す。会社の告知には到達できていない
 - **2026 年 7 月から 9 月の HHS OCR 届出（GL-2026-148 から GL-2026-164）**：影響人数と届出日は [HHS OCR 侵害報告ポータル](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf)の値（2026 年 10 月 11 日取得。取得時点の最新の届出日は 9 月 21 日）による。事案の内容は次の当事者の通知と報道による。Lexington Hospital Corporation（GL-2026-153）、Alta Orthopaedics Medical Group（GL-2026-161）、Nephrology Associates（GL-2026-162）は、届出のほかに当事者の通知も報道も確認できていない
   - WindRose Health Network（GL-2026-148）：[Notice of Data Security Incident（PDF）](https://cdn.zephyrcms.com/28272b72-f409-45c1-92d4-f2829c8df049/-/inline/yes/wind-rose-website-notice-2026-fv.pdf)（当事者）。2026 年 8 月 4 日に、委託先から、委託先が保守と接続に使うリモート管理ツールの未公表の脆弱性について連絡を受けた。第三者がこの脆弱性を使い、8 月 3 日から 4 日にサーバ 1 台へ到達したとみている。電子カルテを置くシステムには影響がない。対象ファイルには、患者の氏名、患者識別番号、医療保険の情報、受診日、医療提供者の名前が含まれる。ツールと委託先の名前は公表されていない
@@ -1251,18 +1347,18 @@ flowchart TD
   - Madera Community Hospital（GL-2026-151）：[Notice of Data Breach（PDF）](https://oag.ca.gov/system/files/Madera%20Community%20Hospital%20-%20Notice%20Templates.pdf)（当事者がカリフォルニア州司法長官へ提出した通知）。2025 年 5 月下旬の 2 日間に不正なアクセスがあり、5 月 29 日に覚知した
   - Minnesota ENT（GL-2026-152）、Arkansas Oral & Maxillofacial Surgeons（GL-2026-154）、Casper Orthopedic Associates（GL-2026-155）、Kern Psychiatric Health and Wellness Center（GL-2026-157）、NFI North（GL-2026-158）、Hawaii Family Dental（GL-2026-159）、Bacon County Health Services（GL-2026-164）：当事者の通知の写しを、集団訴訟の情報サイト classaction.org の転載で確認した（当事者のウェブサイト上の原本は未確認）。Kern Psychiatric はマサチューセッツ州への届出（[2026-1464](https://www.mass.gov/doc/2026-1464-kern-psychiatric-health-and-wellness-center-inc/download)）でも確認できる。PEAR と Qilin の犯行の主張は報道による
   - Heart Care Centers of Illinois（GL-2026-156）：[Heart Care Centers of Illinois Discovers Historic Phishing Attack Exposed Patient Data](https://www.hipaajournal.com/heart-care-centers-of-illinois-data-breach/)（HIPAA Journal による当事者公表の報道、2026 年 7 月 23 日）。職員 1 名のメールアカウントが、2024 年 8 月 22 日から 11 月 6 日に第三者に到達されていた。記事はフィッシングに関連すると伝える。覚知は 2026 年 1 月 15 日である
-  - Provident Behavioral Health（GL-2026-160）、Comprehensive Orthopaedics & Musculoskeletal Care（GL-2026-163）、Atlantic Digestive Specialists（GL-2026-165）：HIPAA Journal の整理による（報道ベース）。Atlantic Digestive Specialists は 2026 年 3 月 16 日から 17 日に到達され、9 月 30 日から通知を始めたと伝えられ、HHS OCR の届出は取得時点で確認できない（[Casper Orthopedic Associates; Atlantic Digestive Specialists Announce Data Breaches](https://www.hipaajournal.com/casper-orthopedic-associates-atlantic-digestive-specialists-data-breaches/)、HIPAA Journal、2026 年 10 月 8 日）
+  - Provident Behavioral Health（GL-2026-160）、Comprehensive Orthopaedics & Musculoskeletal Care（GL-2026-163）、Atlantic Digestive Specialists（GL-2026-165）：HIPAA Journal の整理による（報道ベース）。Atlantic Digestive Specialists は 2026 年 3 月 16 日から 17 日に到達され、9 月 30 日から通知を始めたと伝えられ、HHS OCR の届出は取得時点で確認できない（[Casper Orthopedic Associates; Atlantic Digestive Specialists Announce Data Breaches](https://www.hipaajournal.com/casper-orthopedic-associates-atlantic-digestive-specialists-data-breaches/)、HIPAA Journal、2026 年 10 月 8 日）。Atlantic Digestive Specialists は、その後 2026 年 9 月 30 日付で HHS OCR に 17 万 3853 人と届け出られていることを確認した（2026 年 11 月 1 日取得）
 - **Hospital Israelita Albert Einstein（GL-2026-139）**：[Einstein diz que ataque hacker acessou dados de pacientes](https://sbtnews.sbt.com.br/noticia/saude/einstein-diz-que-ataque-hacker-acessou-dados-de-pacientes)（SBT News による当事者声明の報道、2026 年 10 月 8 日）。不正アクセスの疑いに対し 8 月 4 日に確認の措置を取った。患者データベースの一部が対象で、氏名、納税者番号（CPF）、生年月日を含み、処方や検査結果などの健康情報を含みうる。量の多くは単独の文書で、個人を特定できないものが多いとしている。件数は公表されていない。電子カルテを含む基盤は通常どおり稼働した。ブラジルの個人情報保護当局（ANPD）と連邦警察へ届け出て、対象者へ個別にメールで通知している。データの公開や悪用の形跡はないとしている。病院のウェブサイト上の告知と、連邦警察の発表は確認できていない
 - **St Andrew's Hospital（GL-2026-140）**：['Group of individuals' impacted by data breach at SA hospital](https://www.abc.net.au/news/2026-10-08/group-of-individuals-impacted-by-st-andrews-hospital-data-breach/107243514)（ABC による当事者の説明の報道、2026 年 10 月 8 日）。内部の調査でサーバのデータの一部がダウンロードされたことが判明し、予防のためシステムを停止した。対象は「一群の個人」とされ、人数と情報の種類は公表されていない。オーストラリア情報コミッショナー事務局（OAIC）とオーストラリアサイバーセキュリティセンター（ACSC）へ届け出た
-- **Hospital Clínico de la Universidad de Chile（GL-2026-141）**：[T13 の報道](https://www.t13.cl/noticia/nacional/hospital-clinico-chile-querella-tras-ciberataque-filtracion-informacion-confidencial-30-9-2026)（2026 年 9 月 30 日）。国家サイバーセキュリティ庁からの通知で 9 月 20 日に覚知し、病院長が刑事告訴したと伝える。画像検査の予約と保存のシステム（RIS、PACS）への不正アクセスで、国民識別番号、氏名、検査の種類と結果などが対象とされる（報道ベース）。病院の声明の原文は確認できていない
+- **Hospital Clínico de la Universidad de Chile（GL-2026-141）**：[T13 の報道](https://www.t13.cl/noticia/nacional/hospital-clinico-chile-querella-tras-ciberataque-filtracion-informacion-confidencial-30-9-2026)（2026 年 9 月 30 日）。国家サイバーセキュリティ庁からの通知で 9 月 20 日に覚知し、病院長が刑事告訴したと伝える。画像検査の予約と保存のシステム（RIS、PACS）への不正アクセスで、国民識別番号、氏名、検査の種類と結果などが対象とされる（報道ベース）。病院の声明の原文は確認できていない。同じ報道は、対象の RIS と PACS の供給元が AGFA で、病院が AGFA に封じ込めを依頼し、職員の関与を調べる内部調査を始めたと伝える（報道ベース）
 - **Brighton East Dental Clinic（GL-2026-142）**：[Data Event Notification](https://www.bedc.com.au/di/)（当事者）。2026 年 8 月 13 日に ACSC から通報を受け、8 月 17 日に流出したデータを分析し、4 月上旬に到達されたと判断した。患者の氏名、住所、生年月日、連絡先、治療計画、口腔の X 線画像、紹介状、治療歴、民間医療保険の会員番号が対象である。OAIC、ACSC、ビクトリア州警察へ届け出た。人数は公表されていない
 - **The Hospital for Sick Children（GL-2026-143）**：[SickKids employee information impacted by cybersecurity incident](https://www.sickkids.ca/en/news/archive/2026/SickKids-employee-information-impacted-by-cybersecurity-incident/)（当事者、2026 年 8 月 20 日）。他の組織も使う外部のソフトウェアの脆弱性に関連する事案で、現職と元職の職員と応募者の個人情報が対象である。臨床系のシステムと患者情報は影響を受けていない
 - **General Santos Doctors Hospital（GL-2026-144）**：[GenSan hospital admits 'data breach' after ransomware group's claims](https://mindanews.com/top-stories/2026/09/gensan-hospital-admits-data-breach-after-ransomware-groups-claims/)（MindaNews。報道ベース）。Rhysida の犯行の主張のあとに、病院が不正アクセスとデータ侵害を認めたと伝える。病院の告知の原文は確認できていない
 - **Institut ophtalmologique Sourdille-Atlantique（GL-2026-145）**：[Information aux patients : Incident de sécurité concernant notre ancien prestataire de prise de rendez-vous en ligne (Alaxione)](https://www.sourdille-atlantique.fr/actualite/information-aux-patients-incident-de-securite-concernant-notre-ancien-prestataire-de-prise-de-rendez-vous-en-ligne-alaxione/)（当事者、2026 年 10 月）。2022 年より前にオンライン予約を使った患者の氏名、敬称、メールアドレス、電話番号、住所、生年月日と、125 人の社会保障番号が対象で、医療文書は含まれない。2022 年以降の予約基盤と現行の院内システムは対象外である。Alaxione が CNIL へ届け出た。[GL-2026-104 Point Vision](#GL-2026-104) と同じ委託先の事案である
-- **Kreiskliniken Kassel（GL-2026-146）**：[Kreiskliniken Kassel von kriminellem Cyber-Angriff getroffen](https://www.wlz-online.de/nordhessen/kreiskliniken-kassel-von-kriminellem-cyber-angriff-getroffen-94531876.html)（WLZ による運営者の説明の報道、2026 年 10 月 8 日）。連邦情報セキュリティ庁（BSI）、州のデータ保護監督官、州刑事局へ届け出て告訴したと伝える。運営者の告知の原文は確認できていない
-- **Hôpital Paris Saint-Joseph（GL-2026-147）**：[FrenchBreaches の記録](https://frenchbreaches.com/alertes/h-pital-paris-saint-joseph-mu93cn8lvv9l381ye9f)（報道ベース）。2026 年 9 月 19 日にフォーラムでデータが公開され、病院は委託先の一社がサイバー攻撃を受け、対象は患者の事務的な情報で健康、銀行、社会保障番号の情報は含まないと認めたと伝える。病院の声明の原文は確認できていない。続報として、病院は 9 月 21 日にトップページで、委託先の一社がサイバー攻撃を受けたこと、予防のため受付端末を止めたこと、対象の患者へ連絡したことを告知した（[Fuites Infos](https://fuitesinfos.fr/article/2026-09-19-hopital-paris-saint-joseph) による。10 月 24 日時点で告知はトップページにない）。流出したのは決済のファイルで、氏名、メールアドレス、院内の患者識別子、支払いの回数、金額、日付を含む。同サイトの分析では患者 1 万 5044 人分で、226 件にカード番号の下 4 桁が含まれる。人数は第三者の分析であり、病院の公表値ではない
-- **Parkview Health（GL-2026-168）**：[Parkview says there's 'no indication' of data being compromised in 'systemwide internet outage'](https://www.21alivenews.com/2026/10/19/parkview-says-theres-no-indication-data-being-compromised-systemwide-internet-outage/)（21Alive による当事者の説明の報道、2026 年 10 月 19 日）。不審な活動を検知して意図的にネットワークを止めた。10 月 19 日（月）時点でデータが侵害された兆候はないとし、翌日（火）に MyChart が復旧した。請求とビデオ診療は停止が続く。当事者の [MyChart のページ](https://www.parkview.com/medical-services/virtual-health/mychart)は、MyChart と医師検索が一部の制限付きで復旧し、予約、リマインダ、処方の再発行依頼、メッセージが使える一方、請求とビデオ診療は使えないと告知している
-- **Central Ohio Primary Care Physicians（GL-2026-169）**：[Central Ohio Primary Care provides update on cybersecurity incident](https://spectrumnews1.com/oh/dayton/news/2026/10/15/central-ohio-primary-care-provides-update-on-cybersecurity-incident-that-may-have-leaked-personal-information)（Spectrum News による当事者声明の報道、2026 年 10 月 15 日）。8 月 25 日に覚知した、金銭の支払いを引き出す目的のソーシャルエンジニアリングによる攻撃で、初期の調査で患者と職員の約 140 万人が対象とした。氏名、住所、社会保障番号、金融情報、患者 ID などの限られた健康情報が含まれうる。HHS OCR の届出人数は未確認である
+- **Kreiskliniken Kassel（GL-2026-146）**：[Kreiskliniken Kassel von kriminellem Cyber-Angriff getroffen](https://www.wlz-online.de/nordhessen/kreiskliniken-kassel-von-kriminellem-cyber-angriff-getroffen-94531876.html)（WLZ による運営者の説明の報道、2026 年 10 月 8 日）。連邦情報セキュリティ庁（BSI）、州のデータ保護監督官、州刑事局へ届け出て告訴したと伝える。運営者の告知の原文は確認できていない。続報として、運営者の告知「Information zum Cyberangriff」（[Kreiskliniken Kassel](https://kreisklinikenkassel.de/aktuelles/)、2026 年 10 月 21 日時点）は、覚知を 10 月 5 日とし、攻撃者が患者、職員、応募者の個人データを含むファイルを取得した可能性があると説明している。基本情報と連絡先、治療と看護の記録、投薬、保険と請求、職員と応募者の人事書類が含まれうる。攻撃者は公開すると脅しているが、10 月 21 日時点で公開の兆候はない。2026 年 1 月 1 日以降に治療を受けた人と職員、応募者へ郵送で通知している。両拠点とも稼働している
+- **Hôpital Paris Saint-Joseph（GL-2026-147）**：[FrenchBreaches の記録](https://frenchbreaches.com/alertes/h-pital-paris-saint-joseph-mu93cn8lvv9l381ye9f)（報道ベース）。2026 年 9 月 19 日にフォーラムでデータが公開され、病院は委託先の一社がサイバー攻撃を受け、対象は患者の事務的な情報で健康、銀行、社会保障番号の情報は含まないと認めたと伝える。病院の声明の原文は確認できていない。続報として、病院は 9 月 21 日にトップページで、委託先の一社がサイバー攻撃を受けたこと、予防のため受付端末を止めたこと、対象の患者へ連絡したことを告知した（[Fuites Infos](https://fuitesinfos.fr/article/2026-09-19-hopital-paris-saint-joseph) による。10 月 24 日時点で告知はトップページにない）。流出したのは決済のファイルで、氏名、メールアドレス、院内の患者識別子、支払いの回数、金額、日付を含む。同サイトの分析では患者 1 万 5044 人分で、226 件にカード番号の下 4 桁が含まれる。人数は第三者の分析であり、病院の公表値ではない。続報として、病院の告知 [Information relative à un incident de sécurité impliquant un prestataire de la Fondation Hôpital Saint-Joseph](https://www.hpsj.fr/information-relative-a-un-incident-de-securite-impliquant-un-prestataire-de-la-fondation-hopital-saint-joseph/)（Hôpitaux Saint-Joseph et Marie-Lannelongue、2026 年 9 月 20 日）を確認した。患者の事務手続きを担う委託先で事案があり、一部の患者の個人データへの不正アクセスを確認した。病院の情報システム上の医療記録の侵害は確認されていない。危機対策本部を立ち上げ、規制上の届出を行い、対象者へメールまたは郵便で通知した。人数と委託先名は記載されていない
+- **Parkview Health（GL-2026-168）**：[Parkview says there's 'no indication' of data being compromised in 'systemwide internet outage'](https://www.21alivenews.com/2026/10/19/parkview-says-theres-no-indication-data-being-compromised-systemwide-internet-outage/)（21Alive による当事者の説明の報道、2026 年 10 月 19 日）。不審な活動を検知して意図的にネットワークを止めた。10 月 19 日（月）時点でデータが侵害された兆候はないとし、翌日（火）に MyChart が復旧した。請求とビデオ診療は停止が続く。当事者の [MyChart のページ](https://www.parkview.com/medical-services/virtual-health/mychart)は、MyChart と医師検索が一部の制限付きで復旧し、予約、リマインダ、処方の再発行依頼、メッセージが使える一方、請求とビデオ診療は使えないと告知している。報道は、10 月 25 日に確認した当事者の告知に、すべてのサービスが復旧し、患者情報は侵害されていないと書かれていたと伝える（[DysruptionHub](https://dysruptionhub.com/incidents/profiles/parkview-health-2026-01/)。報道ベース。告知の原文と復旧の日付は確認できていない）
+- **Central Ohio Primary Care Physicians（GL-2026-169）**：[Central Ohio Primary Care provides update on cybersecurity incident](https://spectrumnews1.com/oh/dayton/news/2026/10/15/central-ohio-primary-care-provides-update-on-cybersecurity-incident-that-may-have-leaked-personal-information)（Spectrum News による当事者声明の報道、2026 年 10 月 15 日）。8 月 25 日に覚知した、金銭の支払いを引き出す目的のソーシャルエンジニアリングによる攻撃で、初期の調査で患者と職員の約 140 万人が対象とした。氏名、住所、社会保障番号、金融情報、患者 ID などの限られた健康情報が含まれうる。HHS OCR の届出人数は未確認である。当事者の告知「CYBERSECURITY INFORMATION」（10 月 15 日更新）の写しでも、初期の調査で約 140 万人が影響を受けたとの文言と、手口が電話によるソーシャルエンジニアリング（ビッシング）であることを確認した（[告知の写し（PDF）](https://www.classaction.org/media/central-ohio-primary-care-physicians-data-breach-web-notice-2026.pdf)、classaction.org の転載。当事者のサイト上の原本は未確認）
 - **Mankato Clinic（GL-2026-170）**：[Mankato Clinic Provides Notice of Data Security Event](https://www.mankatoclinic.com/news-releases/mankato-clinic-provides-notice-of-data-security-event/)（当事者、2026 年 10 月 16 日）。8 月 18 日に調査を始め、8 月 12 日から 18 日にネットワーク上の情報が取得されたと判明した。氏名、生年月日、保険、診断、処方、医療記録番号、Medicare と Medicaid の情報などが含まれうる。人数は公表されていない
 - **Mid Florida Dermatology & Plastic Surgery（GL-2026-171）**：[HIPAA Journal](https://www.hipaajournal.com/mid-florida-dermatology-plastic-surgery-data-breach/)（2026 年 10 月 16 日）による整理（報道ベース）。2026 年 3 月 26 日から 30 日にネットワークへ到達され、9 月 10 日にサイトで通知したと伝える。当事者の通知は確認できていない
 - **Northern Counties Health Care（GL-2026-172）**：[Technology Systems Update](https://www.nchcvt.org/technology-systems-update/)（当事者、2026 年 8 月 25 日）。技術環境の一部に影響するサイバーセキュリティの事案で、診療は続けており、軽い遅延がありうるとした。データへの影響と人数は公表されていない
@@ -1270,8 +1366,19 @@ flowchart TD
 - **Icon Cancer Centre（GL-2026-174）**：[Exclusive: Australian patient data compromised in Icon Cancer Centre hack](https://www.cyberdaily.au/security/14285-exclusive-australian-patient-data-compromised-in-icon-cancer-centre-hack)（Cyber Daily による 10 月 12 日の当事者の告知の報道）。委託先のシステムに置いていた一部の患者情報に不正なアクセスがあった。完全な診療記録ではなく、業務の書簡に関わる文書と説明している。オーストラリア連邦警察と関係する規制当局へ届け出た。フォーラムで 3 万 1000 件超の文書が売りに出されたとの主張は未検証である
 - **Hunter Neurology（GL-2026-175）**：[Exclusive: Hunter Neurology investigating patient data breach claims](https://www.cyberdaily.au/security/14305-exclusive-hunter-neurology-investigating-patient-data-breach-claims)（Cyber Daily による当事者の説明の報道、2026 年 10 月 15 日）。犯行の主張は、院内のシステムを預かって支える IT 事業者の環境の事案に関わると説明した。ACSC へ通知した。画像 1 万 5252 件、書簡と報告書 1 万 1819 件、診療記録システムの週次のバックアップ 4 本を持つとの n0n の主張は未検証である
 - **SPZOZ Warszawa-Ursynów（GL-2026-176）**：[Zawiadomienie o naruszeniu ochrony danych osobowych](https://zozursynow.pl/zawiadomienie/)（当事者、2026 年 9 月 9 日更新）。8 月 28 日に、メールサーバの防御が破られ、保存されたメールがランサムウェアで暗号化されたと特定した。複製の可能性を否定できないとし、メールと添付に含まれる患者の氏名、国民識別番号（PESEL）、住所、ICD-10 のコードを含む紹介状、検査と画像の結果、診断書、職員の雇用と給与の情報を挙げた。個人への危険を「高」と評価し、個人データ保護局（UODO）へ届け出た。人数は公表されていない。業務が止まらなかったことは [Super Express](https://www.se.pl/warszawa/cyberatak-na-szpital-hakerzy-mogli-wykrasc-dane-tysiecy-pacjentow-badamy-konsekwencje-aa-rfcY-gKtw-15Zm.html)（2026 年 9 月 8 日）による
-- **NZOZ Śródmieście（GL-2026-177）**：[Bezpieczeństwo danych pacjentów](https://przychodnia.gdynia.pl/strefa-pacjenta/bezpieczenstwo-danych-pacjentow)（当事者。2026 年 10 月 6 日付の報告を含む）。8 月 19 日から 9 月 2 日 15 時 13 分に患者のデータベース（MedicalData）への不正なアクセスがあり、9 月 3 日に覚知し、9 月 16 日に問い合わせ結果の一部が持ち出されたと確認した。氏名、PESEL、住所、電話番号、メールアドレス、健康と治療の情報が含まれうる。人数は特定できていない。パスワードの変更、多要素認証の導入、接続元の制限、監視の強化を行い、UODO、医療分野の CSIRT、警察へ届け出た
+- **NZOZ Śródmieście（GL-2026-177）**：[Bezpieczeństwo danych pacjentów](https://przychodnia.gdynia.pl/strefa-pacjenta/bezpieczenstwo-danych-pacjentow)（当事者。2026 年 10 月 6 日付の報告を含む）。8 月 19 日から 9 月 2 日 15 時 13 分に患者のデータベース（MedicalData）への不正なアクセスがあり、9 月 3 日に覚知し、9 月 16 日に問い合わせ結果の一部が持ち出されたと確認した。氏名、PESEL、住所、電話番号、メールアドレス、健康と治療の情報が含まれうる。人数は特定できていない。パスワードの変更、多要素認証の導入、接続元の制限、監視の強化を行い、UODO、医療分野の CSIRT、警察へ届け出た。告知の更新履歴によると、10 月 9 日に捜査機関へ通報し、10 月 29 日に UODO へ最終の報告を出した。対象者の全体の名簿は確実には再構成できず、人数は引き続き分かっていない
 - **Cutlers Hill Surgery（GL-2026-178）**：[Halesworth surgery warns of delays after 'cyber incident'](https://www.eadt.co.uk/news/26661030.halesworth-surgery-warns-delays-cyber-incident/)（EADT による当事者の告知の報道。掲載日は記事に表示されない。[LeMagIT の Cyberhebdo（2026 年 10 月 23 日）](https://lemagit.fr/actualites/366652693/Cyberhebdo-du-23-octobre-2026-encore-une-semaine-intense)の一覧に 10 月 22 日付で載る）。調剤部門が通常のシステムで医薬品を発注できなくなった。原因と患者データへの影響は公表されていない
+- **BASS Medical Group（GL-2026-180）**：[BASS Medical Group Notifies Individuals of Data Security Incident（PDF）](https://oag.ca.gov/system/files/BASS%20-%20Preliminary%20Regulatory%20Notice%20Letter%20-%20CA_0.pdf)（当事者がカリフォルニア州司法長官へ提出した通知、2026 年 10 月 22 日。[掲載ページ](https://oag.ca.gov/ecrime/databreach/reports/sb24-631746)）。9 月 4 日ごろにネットワーク内の不審な活動を見つけ、9 月 22 日ごろに個人情報と医療情報が閲覧または取得された可能性があると判断した。診療行為のコード、請求情報、健康保険の情報が含まれうる。カリフォルニア州司法長官、FBI、HHS OCR へ届け出たとしている。人数は記載されておらず、HHS OCR のポータルにも取得時点（最新の届出日は 10 月 9 日）で掲載がない
+- **NorthShore Health Centers（GL-2026-181）**：[Notice of Data Privacy Event（PDF）](https://northshorehealth.org/wp-content/uploads/NorthShore-Website-Notice-10-19-26.pdf)（当事者、2026 年 10 月 14 日付）。2026 年 8 月 10 日ごろに不審な活動に気づき、8 月 10 日から 11 日に第三者がネットワークに到達していたと判明した。氏名、社会保障番号、診療と病状の情報、健康保険の情報が含まれうる。人数は審査中である。Insomnia がリークサイトに掲載し、のちにデータを公開したとの記述は [HIPAA Journal](https://www.hipaajournal.com/data-breach-northshore-health-centers/)（2026 年 10 月 27 日）による（報道ベース）。イリノイ州の NorthShore University HealthSystem とは別の組織である
+- **Desert Orthopaedic Center（GL-2026-183）**：[Notice of Data Event の写し（PDF）](https://www.classaction.org/media/desert-orthopaedic-center-data-breach-web-notice-2026.pdf)（当事者の告知、2026 年 10 月 6 日。classaction.org の転載で、当事者のサイト上の原本は未確認）。8 月 7 日ごろに覚知し、一部の情報が無断で閲覧または複製された可能性があると判断した。氏名、連絡先、生年月日、社会保障番号、治療と診断の情報、処方、受診日、担当医、カルテ番号、Medicare と Medicaid の ID、保険と請求の情報が含まれうる。人数は審査中である
+- **Telecare Corporation（GL-2026-184）**：[通知の写し（PDF）](https://www.classaction.org/media/telecare-data-breach-web-notice-2026.pdf)（当事者の告知、2026 年 9 月 28 日。classaction.org の転載で、原本は未確認）。2026 年 1 月 25 日ごろに不審な活動を見つけ、9 月 4 日にデータの審査を終えた。氏名、住所、社会保障番号、生年月日、運転免許証番号、診断、治療、検査結果、投薬、カルテ番号、保険の情報が含まれうる。人数は記載されていない。Qilin が 2026 年 2 月 19 日に掲載したとリークサイトの集計サイトが記録している（犯行の主張のみ）
+- **2026 年 8 月から 10 月の HHS OCR 届出（GL-2026-182、GL-2026-185 から GL-2026-193）**：影響人数と届出日は [HHS OCR 侵害報告ポータル](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf)の値（2026 年 11 月 1 日取得。取得時点の最新の届出日は 10 月 9 日）による。届出日は、Vernon & Waldrep OB-Gyn Associates が 9 月 10 日、Young C. Park DDS と Cameron Regional Medical Center が 9 月 18 日、The Kenaitze Indian Tribe と Center for Bone and Joint Surgery of the Palm Beaches が 9 月 25 日、Bright Smile Dental Care と Bay Area Psychological Consultants が 10 月 1 日、Hattiesburg Eye Clinic が 10 月 5 日、Psychiatry of Texas が 8 月 27 日、Mountain Rheumatology が 8 月 14 日である。The Kenaitze Indian Tribe の侵害期間（2026 年 7 月 16 日から 27 日）と、Center for Bone and Joint Surgery of the Palm Beaches のウェブサイトのフォームが侵害された可能性（患者データが取得された証拠はないとされる）は [HIPAA Journal](https://www.hipaajournal.com/data-breach-paylogix-kenaitze-bone-joint-center-wichita-family-dental/)（2026 年 10 月 27 日）による（報道ベース）。Bright Smile Dental Care は、8 月 3 日に特定したランサムウェアの攻撃で、電子カルテなどを置くサーバが対象になり、患者データへの不正なアクセスの可能性は低いと評価したと [HIPAA Journal](https://www.hipaajournal.com/data-breaches-saber-healthcare-buchalter/)（2026 年 10 月 1 日）が伝える（報道ベース）。ほかの届出は、当事者の通知も報道も確認できていない。Mountain Rheumatology は、10 月 26 日に Qilin がリークサイトに掲載したと集計サイトが記録している（犯行の主張のみ）
+- **Kamalnayan Bajaj Hospital（GL-2026-194）**：[Cyberattack hits 9 servers at Chhatrapati Sambhajinagar Hospital, FIR registered](https://medicaldialogues.in/news/health/hospital-diagnostics/cyberattack-hits-9-servers-at-chhatrapati-sambhajinagar-hospital-fir-registered-182158)（Medical Dialogues、2026 年 10 月 28 日。Times of India の報道を出典とする）。10 月 18 日の未明に病院情報システムが止まり、サーバ 9 台に到達できなくなり、Crypto24 を名乗る身代金の要求文が表示されたと伝える。請求、保険請求、政府の医療保障制度の給付処理が止まり、手作業に切り替えた。インドのコンピュータ緊急対応チーム（CERT-In）と警察へ届け出たとされる。病院の声明の原文は確認できていない（報道ベース）
+- **Servicio Extremeño de Salud（GL-2026-196）**：[El SES detecta un ciberataque que da lugar a una investigación de la Policía Nacional y permite detener al presunto responsable e identificar la afectación a otras administraciones](https://www.juntaex.es/w/ciberataque-ses)（エストレマドゥーラ州政府、2026 年 10 月 29 日）。10 月 5 日に覚知して国家警察へ告訴し、患者向けアプリ「Centro de Salud Online」を通じた臨床情報への不正アクセスで、対象は 1 万 8416 人とした。診療系システムは止まっていない。スペインデータ保護庁へ届け出て、対象者へ SMS、アプリ、メール、郵便で通知した。警察は、ほかの行政機関への影響も特定したとされる。州政府は、この捜査が容疑者の逮捕につながったとしている。逮捕が 10 月 30 日にメリダで行われたことと、販売を目的としていたとの記述は [Redacción Médica](https://www.redaccionmedica.com/autonomias/20261030/detenido-en-merida-el-autor-de-un-ciberataque-que-accedio-datos-sanitarios-mas-pacientes/363908_0.html)（2026 年 10 月 30 日）による（報道ベース）。病院ではなく州の公的医療サービスの患者向けアプリの侵害であり、[Health Service Executive](#GL-2026-105) と同じく病院系に数えた
+- **Huisartsencentrum Klein Iterson（GL-2026-197）**：[Hack](https://www.huisartsencentrumkleiniterson.nl/actueel/hack-21)（当事者、2026 年 9 月 4 日以降更新）。システムの一部に不正アクセスがあり、医療記録の一部、氏名、生年月日、一部で市民サービス番号と連絡先が盗まれた。9 月 10 日に、オランダの医療分野の CERT である Z-CERT が、盗まれた文書をダークウェブで見つけたと連絡した。2019 年以降に登録し 2020 年以降に登録を外れた患者の記録も対象になりうる。警察と個人データ保護機関へ届け出た。人数は公表されていない。覚知の経緯と LockBit 5.0 の主張は [Omroep West](https://www.omroepwest.nl/zorg/5148369/huisartsenpraktijk-gehackt-gegevens-van-patienten-op-straat)（2026 年 9 月 11 日）による（報道ベース）
+- **DNC Sağlık Hizmetleri（GL-2026-198）**：[Kamuoyu Duyurusu (Veri İhlali Bildirimi) – DNC Sağlık Hizmetleri AŞ](https://www.kvkk.gov.tr/Icerik/9069/kamuoyu-duyurusu-veri-ihlali-bildirimi-dnc-saglik-hizmetleri-as)（トルコ個人データ保護庁、2026 年 10 月 21 日）。10 月にサーバの画面に身代金の要求文が表示され、データベースのファイルに到達できなくなって覚知した。氏名、個人番号、連絡先、検査、画像、診断、処方、治療歴、予約、請求、公的医療保険と民間保険の承認記録が対象で、患者、家族、職員、取引先に及ぶ。データベースが暗号化されたため人数は特定できていない。個人データ保護庁は同社を、チャンカヤ区で保健医療サービスを提供する民間の保健医療機関としている。病院か診療所かは確認できていない
+- **Kolmostien Terveys（GL-2026-199）**：[Tietomurto Kolmostien Terveyden tietoja sisältäneeseen tiedostoon on aiheuttanut tietoturvaloukkauksen](https://www.sttinfo.fi/tiedote/72261363/tietomurto-kolmostien-terveyden-tietoja-sisaltaneeseen-tiedostoon-on-aiheuttanut-tietoturvaloukkauksen?lang=fi)（ピルカンマー福祉サービス県、STT 配信、2026 年 8 月 25 日）。7 月 24 日にファイルへの不正アクセスがあり、2016 年 2 月以前に同社が委託を受けて診療を始めた時期の、氏名を伴わない個人識別番号 1 万 263 件と家族や連絡先の電話番号、約 1 万 2000 人分が外部に渡った可能性がある。患者記録と利用者記録には到達していない。国家サイバーセキュリティセンター、データ保護オンブズマン、警察へ届け出た
+- **ヤロスラヴリ州立臨床病院（GL-2026-200）**：[LeMagIT の Cyberhebdo（2026 年 9 月 25 日）](https://www.lemagit.fr/actualites/366651314/Cyberhebdo-du-25-septembre-2026)による（報道ベース）。暗号化型のマルウェアの攻撃で身代金を要求され、データは復元したと伝える。院長と州議会の保健委員会の委員長が、防御の強化の予算を求めたとしている。復元の方法と、身代金を払ったかどうかは確認できていない。ロシアの報道の本文は取得できていない
 
 ---
 
@@ -1572,7 +1679,7 @@ flowchart TD
 | [GL-2026-96](#GL-2026-96) | 2026-09 | Veradigm（米、イリノイ州。電子カルテと医療データ） | サプライチェーン侵害（The Gentlemen） | 委託先の環境から窃取された API の認証情報 | 患者の個人情報が窃取された。診療情報は含まれないと説明 | **停止なし**と説明 | 当事者公表（SEC 提出） |
 | [GL-2026-135](#GL-2026-135) | 2026-07 | Updoc（豪、遠隔診療） | 第三者システムへの不正アクセス | 運用支援に使う第三者のシステム | 公表なし | 未公表 | 当事者公表（通知は報道経由） |
 | [GL-2026-130](#GL-2026-130) | 2026-07（公表 07-08） | ARS Nouvelle-Aquitaine（仏。地域圏保健庁）。委託先は SYADEM | サプライチェーン侵害 | 学校の接種の同意の取得基盤への不正アクセス | 公表なし | 公表なし | 当事者公表 |
-| GL-2026-132 | 2026-07 | AngMar Management Services（米、テキサス州。在宅医療とホスピスの運営管理） | ランサムウェア（Interlock、報道ベース） | 未公表 | 公表なし | 公表なし | 報道のみ（州司法長官への届出の報道） |
+| GL-2026-132 | 2026-07 | AngMar Management Services（米、テキサス州。在宅医療とホスピスの運営管理） | ランサムウェア（Interlock、報道ベース） | 未公表 | 公表なし | 公表なし | HHS OCR 届出 12 万 6196 人（区分は Business Associate） |
 | GL-2026-133 | 2025-10 発生、2026-09 通知 | MedImpact Healthcare Systems（米、カリフォルニア州。薬剤給付管理） | ランサムウェア（データ窃取。Qilin が主張） | 未公表 | 公表なし | 公表なし | 当事者公表（カリフォルニア州司法長官への届出。違反日 2025-10-18、届出日 2026-09-25。人数は報道で、顧客の従業員等 6 万 1702 人。総数は未公表） |
 | GL-2026-134 | 2025-12 発生、2026-09 届出 | Millstone Medical Outsourcing（米、マサチューセッツ州。医療機器の受託業務） | 不正アクセス（データ窃取） | 未公表 | 公表なし | 公表なし | 報道のみ |
 | [GL-2026-124](#GL-2026-124) | 2026-08-12 公表（発生は未公表） | MyDr（波。診療所向けの電子カルテ事業者） | データ侵害（データ窃取） | 未公表 | 診療所の現在の運営に影響なし。過去のデータが対象 | 診療の停止なし | 当事者公表（ポーランド政府の公表。MyDr の確認は報道経由） |
@@ -2383,6 +2490,7 @@ flowchart TD
 | GL-2026-S08 | 2026-07 | Northern Sydney Local Health District（豪、ニューサウスウェールズ州） | 病院系 | 内部不正 | 同地区に勤務する 59 歳の職員が、患者データに無断で到達し、ダウンロードした。7 月 22 日に警察へ通報があり、23 日に自宅を捜索して患者情報を保存したとみられる電子機器を押収し、制限されたデータへの到達の罪で逮捕、起訴した。警察は、初期の捜査ではデータは本人の範囲にとどまるとしている。件数と項目は公表されていない（[Nurse Charged by Cybercrime Squad in Data Breach Case](https://www.miragenews.com/nurse-charged-by-cybercrime-squad-in-data-1716161/)、ニューサウスウェールズ州警察の発表の転載、2026 年 7 月 25 日） | 当事者公表（警察の発表の転載） |
 | GL-2026-S09 | 2023-04 〜 2026-10 | 慶北大学校病院、忠南大学校病院、忠北大学校病院（韓） | 病院系 | 誤送付、誤公開、操作ミス | 3 病院が監査院の公共監査ポータルへ掲載した自己監査の文書 122 件が、個人情報を削除せず黒塗りを重ねただけの状態で、ログインなしにダウンロードできた。うち 11 件に患者の情報が残り、慶北大学校病院では乳がんの遺伝子検査を受けた患者 34 人の氏名と患者番号、職員の結核と HIV の曝露の記録、忠南大学校病院では患者の氏名を含む患者安全事故の報告 96 件が含まれていた。最も古い文書は 2023 年 4 月から 2026 年 10 月 3 日まで公開されていた。10 月 8 日の国政監査で指摘された（[뉴스핌](https://www.newspim.com/news/view/20261008001081)、2026 年 10 月 8 日） | 報道のみ |
 | GL-2026-S10 | 2026-10 | 국립암센터（国立がんセンター、韓、高陽市） | 病院系 | 誤送付、誤公開、操作ミス | 研究者が、2009 年の口腔がんの臨床研究の参加者 **67 人**分の情報を含む研究資料を GitHub へ上げていた。10 月 14 日 13 時 45 分ごろに確認した。項目は登録番号、氏名、生年月日、身長、体重、年齢、発生部位の 7 つ。研究者が同意書をもとに手作業で集め、個人のファイルで保管していたもので、病院の医療情報システムとは無関係としている。資料は直ちに削除した。外部から閲覧されたかは公表されていない。報道は、疾病管理庁からの通報で把握し、10 月 17 日に個人情報保護委員会へ届け出たと伝える（[国立がんセンターの告知](https://www.ncc.re.kr/index.ncc)、[アジアトゥデイ](https://www.asiatoday.co.kr/kn/view.php?key=20261019010006215)、2026 年 10 月 19 日。国会議員が個人情報保護委員会から受けた資料の報道） | 当事者公表 |
+| GL-2026-S11 | 2026-10 | Royal Darwin Hospital（豪、ノーザンテリトリー準州ダーウィン。公立病院） | 病院系 | 内部不正 | 10 月 12 日から 14 日に産婦人科に在籍した医療オブザーバー（海外で資格を得た医師）が、患者の氏名、病院の記録番号、病棟とベッドの番号、主訴、既往歴、検査、治療方針が写った画像と、患者の診療を議論する職員会議の動画を Instagram へ投稿した。準州の保健当局（NT Health）は当初対象を 5 人と説明し、のちに 12 人へ訂正した。オブザーバーの在籍を終え、保健相が準州の情報コミッショナーと警察へ付託し、オブザーバー制度を一時停止した（[ABC](https://www.abc.net.au/news/2026-10-25/nt-rdh-privacy-breach-medical-patient-info-posted-to-instagram/107304564)、2026 年 10 月 25 日、[ABC](https://www.abc.net.au/news/2026-10-28/nt-health-backtracks-rdh-privacy-breach-5-or-12-patients/107315472)、2026 年 10 月 28 日。当事者の説明の報道） | 当事者公表（報道経由） |
 
 <a id="GL-2026-S01"></a>
 
@@ -2401,6 +2509,7 @@ flowchart TD
 - 捜査：警察が容疑者 1 名を逮捕した。
 - 診療への影響：なし。
 - 公表された対策：内部システムの点検、サイバーセキュリティ対策の強化、職員への意識向上研修。
+- 規制当局の判断：報道は、2026 年 10 月 30 日に個人資料私隠専員公署が調査結果を公表し、醫院管理局が個人資料（私隠）条例に違反したと認定して執行通知を出したと伝える。影響は **5 万 6243 人**（患者 5 万 5761 人、九龍東クラスタの現職と元職の職員 482 人）とされ、患者の項目には生年月日と予約日も含まれる。主な原因として、委託先の操作の監視不足、委託先が管理するシステムに役割に応じたアクセス管理がなかったこと、リスク評価と監査の不足が挙げられた。醫院管理局は結果を受け入れたとされる（報道ベース。公署の報告書の原文は確認できていない）。
 
 **分析**
 
@@ -2415,6 +2524,7 @@ flowchart TD
 - [Hospital Authority's statement regarding suspected incident of patient data being leaked on third-party platform](https://www.info.gov.hk/gia/general/202604/04/P2026040400462.htm)（香港特別行政区政府新聞公報、2026 年 4 月 4 日）
 - [Patient data leak reported](https://www.news.gov.hk/eng/2026/04/20260404/20260404_152124_997.html)（news.gov.hk、2026 年 4 月 4 日）
 - [Reports Unauthorised Access and Leak of Patient Data](https://www.hkcert.org/blog/reports-unauthorised-access-and-leak-of-patient-data-over-56-000-individuals-affected-hkcert-urges-enhanced-protection-and-proactive-risk-management)（HKCERT、2026 年 4 月）
+- [香港01の報道](https://www.hk01.com/社會新聞/60405409/)、[點新聞の報道](https://www.dotdotnews.com/a/202610/30/AP6ae483fde4b02fd1c5f606b5.html)（2026 年 10 月 30 日。個人資料私隠専員公署の調査結果の報道。人数の内訳は香港01による）
 
 ---
 
@@ -2485,7 +2595,7 @@ flowchart TD
 | University of Texas at San Antonio へのサイバー攻撃（2026 年 8 月） | 学務系の停止であり、医療部門である UT Health San Antonio への影響がないと当事者が説明している |
 | Centre Hospitalier Intercommunal de Haute-Comté の復旧継続（仏、2026 年 3 月時点で端末約 1000 台とアプリケーション約 200 本の再構築が継続） | 発生は 2025 年 10 月であり、[2025 年の履歴](2025-timeline.md)の対象である。本年は復旧の経過のみ |
 | 医療研究機関の REDCap サーバからの研究データ窃取（2026 年 6 月） | 被害組織名が公表されておらず、対象の範囲を特定できない |
-| ManageMyHealth へのデータ窃取と恐喝（新、患者ポータル、12 万人から 12 万 7000 人） | 発生は 2025 年 12 月 30 日であり、[GL-2025-28](2025-timeline.md#GL-2025-28) として収録済みである。本年は高等法院の差止め、規制当局の調査結果（5 月 27 日）と是正通知（9 月 23 日）の公表があり、規制当局の動きは GL-2025-28 に記載した |
+| ManageMyHealth へのデータ窃取と恐喝（新、患者ポータル、12 万人から 12 万 7000 人） | 発生は 2025 年 12 月 30 日であり、[GL-2025-28](2025-timeline.md#GL-2025-28) として収録済みである。本年は高等法院の差止め、規制当局の調査結果（5 月 27 日）と是正通知（9 月 23 日）の公表、10 月 30 日の最終報告があり、規制当局の動きは GL-2025-28 に記載した |
 | Saint Anthony Hospital のメールアカウント侵害（米、シカゴ、14 万 6108 人） | 発生は 2025 年 2 月であり、[GL-2025-70](2025-timeline.md#GL-2025-70) として収録済みである。2026 年 3 月の届出は、対象人数の確定に伴う更新である |
 | Vitex Pharmaceuticals へのランサムウェア攻撃（豪、2026 年 8 月、The Gentlemen が犯行を主張） | ビタミンと健康補助食品の受託製造業者であり、本リポジトリの[対象の区分](../README.md#対象の区分)では製薬企業に当たらない。当事者の公表資料も確認できない |
 | Services Australia のメディケア統計ポータルへの AI エージェントによる意図しない到達（豪、2026 年 6 月発生、9 月 24 日に首相が公表） | 到達したのは集計統計と内部のファイル名で、個人のメディケア記録には到達していないと当局が説明している。悪意ある攻撃ではなく、AI エージェントの意図しない挙動であり、公的医療保険の運営機関は本リポジトリの区分に当たらない |
@@ -2501,20 +2611,39 @@ flowchart TD
 | Star Hospitals の患者記録の外部サイトへの掲載（印、ハイデラバード、2026 年 8 月報道） | 報道の事件番号が 2025 年のものであり、発生と公表の年を確認できない |
 | Ampath Laboratories へのサイバー攻撃（南ア、2026 年 10 月 2 日検知） | 病理検査の事業者であり、病院や診療所ではない |
 | Quest Diagnostics の侵害（米、2026 年 10 月 21 日覚知） | 臨床検査の事業者であり、医療機関ではない。同じ週の University Hospitals（GL-2026-167）との関係も公表されていない |
-| Blueberry Pediatrics の侵害（米、2026 年 8 月、BI ツール Metabase の脆弱性） | 小児のオンライン診療の事業者で、医療機関として数えるかの判断がつかない。人数も公表されていない |
+| Blueberry Pediatrics の侵害（米、2026 年 8 月、BI ツール Metabase の脆弱性） | 小児のオンライン診療の事業者で、医療機関として数えるかの判断がつかない。当事者は 2026 年 10 月 10 日にカリフォルニア州司法長官へ通知を出し、Metabase の脆弱性の悪用で患者データが盗まれ 8 月 22 日に把握したとしている。処方の IT 事業者 Photon Health の別の侵害も通知している。報道は約 34 万 1000 人と伝える |
 | UltraMobile Imaging のネットワーク障害（米、2026 年 7 月、7 万 5000 人と報道） | 移動式の画像診断の事業者であり、病院や診療所ではない |
 | Hospices Civils de Lyon の委託先の事案（仏、2026 年 8 月公表） | 委託先から盗まれた可能性があるのは 2020 年の移行作業に由来する職員の情報（氏名、写真、職務など）で、患者の医療データは含まれないと当事者が説明している（報道による） |
 | 10 月に欧州の医療機関名が掲載された、リークサイトとフォーラムの犯行の主張 | 犯行の主張のみで、当事者の公表も独立した報道も確認できない |
-| Desert Orthopaedic Center、Telecare Corporation、BASS Medical Group、Marana Health Center（米） | 当事者の通知の本文、または影響人数を確認できていない。確認できた時点で収録を判断する |
+| Centre hospitalier intercommunal des Alpes du Sud（仏、2026 年 10 月 17 日）、Clinique de Vontes（仏、9 月 4 日）への犯行の主張 | 犯行の主張と第三者の分析のみで、当事者の確認がない |
+| PHP の脆弱性の公表を受けた病院のウェブサイトの予防的な停止（2026 年 10 月 21 日以降。独、瑞、白の大学病院ほか） | 予防のための停止で、侵害は公表されていない。Charité のその後の侵害（GL-2026-195）は、同院が当該の脆弱性と無関係と説明している |
+| Silicon Practice の経営破綻による GP 診療所のウェブサイトの停止（英、2026 年 10 月） | 委託先が管理手続きに入ったことによる停止であり、サイバー攻撃やデータ侵害の公表は確認できない |
+| IQ Dental（波、歯科向けクラウドソフトウェア、2026 年 10 月 1 日に不正アクセス） | ソフトウェアの事業者であり、利用する歯科診療所が自ら患者へ告知したものは確認できていない |
+| Ada Mert Sağlık Hizmetleri（土、サカリヤ県。個人データ保護庁の 2026 年 9 月 9 日の公表、9 月 2 日から 3 日のランサムウェア） | 公表に施設名がなく、同社が病院を運営する医療機関であることを公式の情報で確認できない |
+| Medikalyapı Sağlık Yatırımları（土、個人データ保護庁の 2026 年 10 月 7 日の公表） | 対象は職員、利用者、顧客で、病院、診療所、患者への言及がなく、事業の内容を確認できない |
+| Inowrocław の依存症治療施設のデータ（波、Medyc 経由と報道） | Qbusoft の Medyc の侵害（GL-2026-125）に由来し、委託先の侵害を委託元ごとに重ねて数えない方針による |
+| Marana Health Center（米） | 当事者の告知、報道、HHS OCR の届出のいずれも確認できていない |
+| IMS Care Center（米、アリゾナ州フェニックス。2026 年 6 月のメール環境への不正アクセス、10 月通知と報道） | 通知の写し（10 月 16 日付）で、6 月 17 日から 18 日にメール環境が閲覧された可能性と、氏名、住所、社会保障番号、医療情報が対象であることは確認できたが、人数が不明で、医療機関であることを公式のサイトで確認できていない |
+| Urologic Specialists of Oklahoma（米、2026 年 10 月 23 日） | リークサイトの集計サイトの記録（10 月 23 日、Everest の主張）のみで、当事者の告知も報道も確認できていない |
+| Alma Family Services（米、カリフォルニア州。2026 年 10 月にカリフォルニア州司法長官へ届出） | カリフォルニア州司法長官への通知（10 月 19 日）は職員向けである。HHS OCR には医療提供者の区分で 2753 人（9 月 10 日）の届出があるが、両者の関係が分からない |
+| Santiam Hospital & Clinics、Suburban Orthopaedics、Arthritis Center of Riverside、Kingwood Endoscopy、Beach Eye Medical Group ほか、10 月後半に米国の医療機関名が掲載された犯行の主張 | リークサイトを集計するサイトの記録のみで、当事者の公表も独立した報道も確認できない |
+| American Addiction Centers（米、テネシー州。Salesforce の環境からの情報の取得、2026 年 8 月にカリフォルニア州司法長官と HHS OCR へ届出、32 万 7754 人） | HHS OCR への届出の区分が Business Associate（委託先）で、通知も医療の提供者としての説明をしていない。対象は初回の問い合わせで得た情報で、電子カルテには到達していないとしている。医療機関であることを公式の情報で確認できない |
+| Denver Health Medical Plan（米、コロラド州。HHS OCR 届出 23 万 8083 人） | 医療保険のプランであり、医療機関ではない |
+| ソウル江南の整形外科への恐喝（韓、2026 年 10 月 11 日に確認と報道） | 医療機関名が公表されていない |
+| 영서의료재단（牙山忠武病院、天安忠武病院）の会計ソフト事業者の侵害（韓、2026 年 10 月 30 日告知） | 対象は取引先の名称と口座番号などで、患者の診療情報は含まれないと財団が説明している |
+| Sunnybrook Health Sciences Centre、EpicHealth Medical Clinic、Salauno Salud、Instituto Nacional de Infectologia Evandro Chagas ほか、8 月から 10 月にアジア太平洋、中南米、カナダの医療機関名が掲載された犯行の主張 | リークサイトを集計するサイトの記録のみで、当事者の公表も独立した報道も確認できない |
+| NSW Health への犯行の主張（豪、2026 年 8 月 27 日） | 当事者が、システムとデータに影響した証拠はないと否定している |
+| チリの医用画像サーバ 2 台の認証なしの公開（2026 年 10 月 29 日報道、25 万人超） | 運営する医療機関名が報じられていない |
+| アルゼンチンの医療機関 15 以上への、AI エージェントを使った侵入（CrowdStrike、2026 年 10 月 21 日公表） | 被害組織名が公表されていない |
 
 ---
 
 サイバー攻撃の事例を追加するときは、[事例テンプレート](../../../reference/_templates/incident.md) をコピーし、該当する区分の節に追記してほしい。
-識別子は `GL-2026-179` から順に付ける。
+識別子は `GL-2026-201` から順に付ける。
 `GL-2026-80` と `GL-2026-94` は欠番であり、対応する事案はない。
 
 サイバー攻撃以外の事案は、[その他の事案テンプレート](../../../reference/_templates/incident-other.md) をコピーし、「その他の事案」の節に追記する。
-識別子は `GL-2026-S11` から順に付ける。
+識別子は `GL-2026-S12` から順に付ける。
 
 ---
 

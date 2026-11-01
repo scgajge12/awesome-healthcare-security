@@ -2639,6 +2639,7 @@
 - 情報流出：患者およそ 12 万人から 12 万 7000 人分、医療文書 40 万点超。紹介状、退院時要約、検査結果、画像診断の報告書などが含まれる。対象となった記録は 2017 年から 2019 年のものである。
 - 診療への影響：Health New Zealand は、自らのシステムには影響がないと確認した。
 - 公表された対策：システムを保全し、専門事業者を起用して調査した。専用の電話窓口を設け、2026 年 1 月上旬から対象者へ電子メールで通知を始めた。2026 年 1 月 6 日、高等法院がデータの拡散を差し止める仮処分を認めた。プライバシー・コミッショナーが 1 月 21 日に正式な調査を開始し、保健大臣が 1 月 5 日に政府としての緊急の点検を指示した。
+- 規制当局の判断：プライバシー・コミッショナーは第 1 段の報告で、Health New Zealand と Manage My Health の双方がプライバシー法に違反したと認定し、両者に是正通知を出した。2026 年 10 月 30 日に第 2 段の最終報告を公表して調査を終えた。最終報告は、影響を受けた人の 9 割がノースランドの病院の患者で、同地域のマオリの患者と医療に偏った影響が出たと指摘した。苦情は約 50 件である。登録を完了していないアカウントには追加の収集と保存の権限がないこと、休眠アカウントは原則 12 か月で本人に確認すること、内部の手続きの弱さは通知の遅れの理由にならないこと、委託を受けた側が委託元の合意のない設計を決めた場合は独立して責任を負うことを示した。
 
 **分析**
 
@@ -2650,6 +2651,7 @@
 
 - [Manage My Health](https://www.managemyhealth.co.nz/)
 - [Office of the Privacy Commissioner, New Zealand](https://www.privacy.org.nz/)
+- [Final report into Manage My Health inquiry a wake-up call for agencies](https://www.privacy.org.nz/tuhono-connect/statements-media-releases/final-report-into-manage-my-health-inquiry-a-wake-up-call-for-agencies/)（Office of the Privacy Commissioner、2026 年 10 月 30 日）
 - [Health New Zealand Te Whatu Ora](https://www.tewhatuora.govt.nz/)
 
 ---
