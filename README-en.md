@@ -433,6 +433,11 @@ Includes why one-shot delivery breaks post-incident reproduction.
 
 </td>
 <td width="50%" valign="top">
+
+#### 👤 [Misuse of Legitimate Access](docs/technology/insider-misuse.md)
+
+Browsing records without a care reason, photos and videos posted to social media, and patient data entered into unapproved AI tools. Groups the 2026 cases by type and sets out access-log audit conditions and how the cases came to light.
+
 </td>
 </tr>
 </table>
@@ -501,6 +506,7 @@ What happens after a breach: the first decisions, keeping care running while the
 - [BCP for cyber attacks](docs/response/bcp-cyber.md)
 - [Infrastructure posture and external dependencies](docs/response/dependencies.md)
 - [Tabletop exercise scenarios](docs/response/tabletop.md)
+- [Breach reporting and patient notification](docs/response/notification.md)
 
 Remaining topics are being added.
 
@@ -520,6 +526,7 @@ Who decides, and how: the CISO role and reporting lines, reporting to the board,
 - [The cost of an incident, and how to explain it to the board](docs/governance/cost.md)
 - [Cyber insurance and risk transfer](docs/governance/insurance.md)
 - [Where to start with no dedicated staff](docs/governance/small-organizations.md)
+- [Managing vendors and software providers](docs/governance/third-party-risk.md)
 
 Individual pages are being added.
 
@@ -640,6 +647,7 @@ awesome-healthcare-security/
 │   │   ├── email-domain.md          Email and domain management (sender auth, lapsed domains, BEC)
 │   │   ├── seo-poisoning.md         Search-channel poisoning (staff searches, patient searches, hosts)
 │   │   ├── media-disposal.md        Media disposal and device trade-in (sanitization, evidence)
+│   │   ├── insider-misuse.md        Misuse of legitimate access (record browsing, social media posts, AI tools)
 │   │   └── segmentation.md          Network segmentation (zone model, verification, exceptions)
 │   ├── practice/                    Assessment and practice
 │   │   ├── threat-modeling.md       Threat modeling for healthcare (trust boundaries, STRIDE, attack trees)
@@ -648,9 +656,9 @@ awesome-healthcare-security/
 │   │   ├── legal-boundary.md        Legal boundaries of testing and research (statutes, authorization)
 │   │   ├── pentest/                 Security assessment and penetration testing
 │   │   └── bug-bounty/              Bug bounty and vulnerability disclosure
-│   ├── response/                    Incident response and continuity (cyber BCP, infrastructure and dependencies, tabletop exercises, first response, reporting)
+│   ├── response/                    Incident response and continuity (cyber BCP, infrastructure and dependencies, tabletop exercises, reporting and patient notification)
 │   ├── guidelines/                  Guidelines and regulation
-│   ├── governance/                  Governance and management (executive accountability, incident cost, small organizations)
+│   ├── governance/                  Governance and management (executive accountability, incident cost, small organizations, vendor management)
 │   └── reference/                   Reference
 │       ├── pharma/                  Pharmaceutical security
 │       ├── labs-communities/        Labs and communities

@@ -98,14 +98,15 @@ GitHub は Markdown 中のインライン `<svg>` を除去するため、ファ
 | `docs/technology/seo-poisoning.md` | 検索経路の汚染（SEO ポイズニング）。職員の検索が初期侵入になる型、患者が偽サイトや未承認の販売サイトに到達する型、自組織のサイトが踏み台になる型。ATT&CK の段階との対応、配信側の制御が調査に与える制約、検知の条件、演習で測れる範囲 |
 | `docs/technology/media-disposal.md` | 記憶媒体の廃棄と機器の下取り（消去、証跡、中古市場） |
 | `docs/technology/segmentation.md` | ネットワークの分離（ゾーンモデル、到達性の確認、例外の管理） |
+| `docs/technology/insider-misuse.md` | 正規の権限からの漏えい（目的外の閲覧と利用、撮影と SNS への投稿、承認されていないツールへの入力、アクセスログの監査） |
 | `docs/practice/threat-modeling.md` | 医療の脅威モデリング（信頼境界、STRIDE、攻撃ツリー、順序づけ） |
 | `docs/practice/attack-surface.md` | 外部から見た自組織の攻撃面（棚卸し、測り方の線引き、継続） |
 | `docs/practice/legal-boundary.md` | 検証と調査の法的境界（条文、立場ごとの線、許諾の文面、報告の経路） |
 | `docs/practice/pentest/` | セキュリティ診断とペネトレーションテスト（医療機関、製薬企業、医療機器）。`htb-style-hospital.md` は演習環境の攻略の型を病院に当てはめた読み替えと、商用メニューとの対応 |
 | `docs/practice/bug-bounty/` | バグバウンティと脆弱性開示（医療分野） |
-| `docs/response/` | インシデント対応と事業継続（サイバー BCP、基盤の構えと外部依存、演習シナリオ）。初動、ダウンタイム運用、届出、復旧は順次追加する |
+| `docs/response/` | インシデント対応と事業継続（サイバー BCP、基盤の構えと外部依存、演習シナリオ、届出と患者への通知）。初動、ダウンタイム運用、復旧は順次追加する |
 | `docs/guidelines/` | ガイドラインと法規制 |
-| `docs/governance/` | 経営とガバナンス（体制、経営層への報告、予算、リスク移転） |
+| `docs/governance/` | 経営とガバナンス（体制、経営層への報告、予算、リスク移転、委託先とソフトウェア事業者の管理） |
 | `docs/reference/pharma/` | 製薬企業のセキュリティ（治験と研究データ、製造 OT、原薬と受託製造） |
 | `docs/reference/labs-communities/` | ラボ、コミュニティ |
 | `docs/reference/resources/` | ツール、論文、研究テーマ、学習リソース、リークサイト横断フィード |

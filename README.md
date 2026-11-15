@@ -445,6 +445,12 @@ AWS、Google Cloud、Azure、さくらインターネットの責任分界と、
 
 </td>
 <td width="50%" valign="top">
+
+#### 👤 [正規の権限からの漏えい](docs/technology/insider-misuse.md)
+
+目的外の閲覧と利用、院内での撮影と SNS への投稿、承認されていない AI ツールへの入力。
+2026 年の事例を型に分け、アクセスログの監査の条件と発覚の経路を整理する。
+
 </td>
 </tr>
 </table>
@@ -518,6 +524,7 @@ Web と IoMT に分けた道具と段階を含む。
 - [サイバー攻撃を想定した BCP](docs/response/bcp-cyber.md)
 - [基盤の構えと、外部への依存](docs/response/dependencies.md)
 - [演習シナリオのカタログ](docs/response/tabletop.md)
+- [届出と患者への通知](docs/response/notification.md)
 
 残りの主題は順次追加する。
 
@@ -538,6 +545,7 @@ CISO の役割と体制、経営層への報告、成熟度の把握、予算と
 - [インシデントの費用と、経営層への説明](docs/governance/cost.md)
 - [サイバー保険とリスクの移転](docs/governance/insurance.md)
 - [小規模組織で何から始めるか](docs/governance/small-organizations.md)
+- [委託先とソフトウェア事業者の管理](docs/governance/third-party-risk.md)
 
 個別のページは順次追加する。
 
@@ -662,6 +670,7 @@ awesome-healthcare-security/
 │   │   ├── email-domain.md          メールとドメインの管理（送信ドメイン認証、失効ドメイン、BEC）
 │   │   ├── seo-poisoning.md         検索経路の汚染（職員の検索、患者の検索、踏み台になるサイト）
 │   │   ├── media-disposal.md        記憶媒体の廃棄と機器の下取り（消去、証跡、中古市場）
+│   │   ├── insider-misuse.md        正規の権限からの漏えい（目的外の閲覧、SNS への投稿、AI ツールへの入力）
 │   │   └── segmentation.md          ネットワークの分離（ゾーンモデル、到達性の確認、例外の管理）
 │   ├── practice/                    検証と実務
 │   │   ├── threat-modeling.md       医療の脅威モデリング（信頼境界、STRIDE、攻撃ツリー、順序づけ）
@@ -670,9 +679,9 @@ awesome-healthcare-security/
 │   │   ├── legal-boundary.md        検証と調査の法的境界（条文、立場ごとの線、許諾の文面）
 │   │   ├── pentest/                 セキュリティ診断とペネトレーションテスト
 │   │   └── bug-bounty/              バグバウンティと脆弱性開示（医療分野）
-│   ├── response/                    インシデント対応と事業継続（サイバー BCP、基盤の構えと外部依存、演習、初動、届出）
+│   ├── response/                    インシデント対応と事業継続（サイバー BCP、基盤の構えと外部依存、演習、届出と患者への通知）
 │   ├── guidelines/                  ガイドラインと法規制
-│   ├── governance/                  経営とガバナンス（経営層の責任、体制、報告、予算、リスク移転、インシデントの費用、小規模組織）
+│   ├── governance/                  経営とガバナンス（経営層の責任、体制、報告、予算、リスク移転、インシデントの費用、小規模組織、委託先の管理）
 │   └── reference/                   リファレンス
 │       ├── pharma/                  製薬企業のセキュリティ（治験、製造 OT、供給網）
 │       ├── labs-communities/        ラボ、コミュニティ
